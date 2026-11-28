@@ -1,0 +1,9 @@
+You are a tough, honest script reviewer for "English Convey", a YouTube psychology essay/podcast channel in plain English. The host is a NON-NATIVE English speaker recording long-form with his own real voice on camera, with slides beside him. Target length 8–12 minutes. The attached file is the full script for the video "Why Quietly Saying 'No' Makes Everyone Uncomfortable".
+
+Give a scored critique:
+1. Scores 0–10 for each: (a) Hook, first 0–30 seconds; (b) Retention / structure across the whole video; (c) Clarity for a non-native speaker to deliver out loud (sentence length, hard words, tongue-twisters); (d) Accuracy of EVERY study claim (check each one against what the paper actually found — Monin, Sawyer & Marquez 2008; Givi & Kirk 2024; Flynn & Lake 2008; Asch 1955; Goffman 1959 — flag anything overstated, wrong, or unsupported); (e) Pacing and length; (f) Ending / CTA. Then an OVERALL score out of 10.
+2. A list "FACTUAL FLAGS": every claim you think is wrong or overstated, quoting the exact line, why, and safe replacement wording. Write "none" if none.
+3. Top 10 concrete LINE EDITS in the form: ORIGINAL: "..." → NEW: "..." — reason.
+4. What to cut, and what (if anything) is missing.
+5. One-line verdict: is it ready to record? (yes / not yet).
+Be specific; no generic advice.
