@@ -1,115 +1,503 @@
-# نشانه‌های صدا برای هر کلیپ (ثانیه از شروع کلیپ). برای افکت صوتی در تدوین.
+# Sound cues per slide clip (seconds from clip start) — whoosh/pop/tick etc. for the edit or the OBS soundboard.
 
-## slide-01  (6.0s)  حالت: rise / pan-right
+## slide-01  (4.2s)  viral_podcast
 
-## slide-02  (6.0s)  حالت: rise / depth
-   0.22s  ووش (ورود عنوان)  Why Quietly Saying "No" Makes 
+## slide-02  (5.9s)  viral_podcast
 
-## slide-03  (6.0s)  حالت: blur / zoom-out
-   0.22s  ووش (ورود عنوان)  Three forces behind the pause
-   0.59s  پاپ (حباب/نشان)  
-   0.59s  ووش (ورود عنوان)  1
-   0.81s  پاپ (حباب/نشان)  
-   0.81s  ووش (ورود عنوان)  2
-   1.03s  پاپ (حباب/نشان)  
-   1.03s  ووش (ورود عنوان)  3
+## slide-03  (4.0s)  viral_podcast
 
-## slide-04  (6.0s)  حالت: mask / pan-left
-   0.24s  شروع تیک شمارنده  1
-   0.34s  ووش (ورود عنوان)  Fear Inside Your Own Head
-   0.96s  پایان شمارش (دینگ)  1
+## slide-04  (5.0s)  kinetic_text
+    0.15s  tick  THE FOURTH FRIEND
+    0.22s  whoosh  "I'm good, thanks."
+    0.65s  whoosh-subtle  line
 
-## slide-05  (6.0s)  حالت: mask / depth
-   0.28s  ووش (ورود عنوان)  Find one stranger who will wal
-   0.32s  ورود نرم کارت‌ها  
-   0.40s  پاپ (حباب/نشان)  Columbia students
-   0.51s  شروع تیک شمارنده  7.2
-   0.62s  شروع تیک شمارنده  2.3
-   1.49s  پایان شمارش (دینگ)  7.2
-   1.60s  پایان شمارش (دینگ)  2.3
+## slide-05  (7.5s)  viral_podcast
 
-## slide-06  (6.0s)  حالت: slide / zoom-out
-   0.22s  ووش (ورود عنوان)  Two sides of a no
-   0.32s  ورود نرم کارت‌ها  
-   0.40s  پاپ (حباب/نشان)  VS
+## slide-06  (8.0s)  viral_podcast
 
-## slide-07  (6.0s)  حالت: blur / breathe
-   0.28s  ووش (ورود عنوان)  Pilot survey: most had said ye
-   0.32s  ورود نرم کارت‌ها  
-   0.40s  پاپ (حباب/نشان)  5 studies · 2,000+ people
-   0.51s  شروع تیک شمارنده  77
-   1.49s  پایان شمارش (دینگ)  77
+## slide-07  (5.0s)  hook_title
+    0.15s  tick  THE QUESTION
+    0.22s  whoosh  Why can two quiet words
+    0.63s  whoosh  make a room freeze?
 
-## slide-08  (6.0s)  حالت: scale / zoom-out
-   0.22s  ووش (ورود عنوان)  What decliners expect vs what 
-   0.32s  ورود نرم کارت‌ها  
-   0.40s  پاپ (حباب/نشان)  VS
+## slide-08  (9.3s)  title_card
+    0.15s  tick  ENGLISH CONVEY · PSYCHOLOGY
+    0.22s  whoosh  Why Quietly Saying "No" Makes 
 
-## slide-09  (6.0s)  حالت: rise / breathe
-   0.22s  ووش (ورود عنوان)  Why vanilla doesn't start an a
-   0.32s  ورود نرم کارت‌ها  
-   0.40s  پاپ (حباب/نشان)  VS
+## slide-09  (4.6s)  viral_podcast
 
-## slide-10  (6.0s)  حالت: rise / breathe
-   0.30s  ووش (ورود عنوان)  A personal boundary tells peop
-   0.32s  ورود نرم کارت‌ها  
+## slide-10  (7.2s)  three_cards
+    0.22s  whoosh  Three forces behind the pause
+    0.32s  card  01Fear in your head
+    0.42s  card  02Silent judgment
+    0.52s  card  03Group pressure
 
-## slide-11  (6.0s)  حالت: blur / breathe
-   0.22s  ووش (ورود عنوان)  Boundary or principle?
-   0.32s  ورود نرم کارت‌ها  
-   0.40s  پاپ (حباب/نشان)  VS
+## slide-11  (8.9s)  chapter_card
+    0.15s  tick  FORCE 01
+    0.22s  whoosh  Fear Inside Your Own Head
+    0.36s  swish  draw
 
-## slide-12  (6.0s)  حالت: slide / breathe
-   0.22s  ووش (ورود عنوان)  Social life as theater
-   0.32s  ورود نرم کارت‌ها  
-   0.40s  پاپ (حباب/نشان)  VS
+## slide-12  (9.3s)  lower_third
+    0.38s  ding  STUDY · 2008
+    0.38s  card  Flynn & Lake (2008)Columbia st
+    0.50s  whoosh-subtle  line
+    0.62s  whoosh-subtle  Flynn & Lake (2008), JPSP 95(1
 
-## slide-13  (6.0s)  حالت: scale / zoom-out
-   0.40s  پاپ (حباب/نشان)  MORAL REBELS
+## slide-13  (6.3s)  big_number
+    0.15s  shutter  
+    0.15s  tick  THEIR GUESS
+    0.30s  count-start  7.2
+    0.47s  whoosh  people they expected to ask fo
+    0.62s  whoosh-subtle  Flynn & Lake (2008), JPSP 95(1
+    1.19s  count-end  7.2
 
-## slide-14  (6.0s)  حالت: slide / zoom-out
-   0.22s  ووش (ورود عنوان)  How outsiders saw the refuser
-   0.32s  ورود نرم کارت‌ها  
-   0.40s  پاپ (حباب/نشان)  VS
+## slide-14  (6.3s)  big_number
+    0.15s  shutter  
+    0.15s  tick  REALITY
+    0.30s  count-start  2.3
+    0.47s  whoosh  people they actually needed, o
+    0.62s  whoosh-subtle  Flynn & Lake (2008), JPSP 95(1
+    1.19s  count-end  2.3
 
-## slide-15  (6.0s)  حالت: mask / pan-left
-   0.22s  ووش (ورود عنوان)  Why rebels spark dislike
-   0.32s  ورود نرم کارت‌ها  
+## slide-15  (8.7s)  study_card
+    0.15s  tick  STUDY · 2008
+    0.21s  tick  Columbia students
+    0.32s  card  Flynn & Lake (2008)Journal of 
+    0.46s  card  Predicted asks
+    0.56s  card  Actual asks
+    0.62s  whoosh-subtle  Flynn & Lake (2008), JPSP 95(1
+    0.72s  whoosh-subtle  Study 2 · averages per partici
+    0.74s  count-start  7.2
+    0.84s  count-start  2.3
+    1.72s  count-end  7.2
+    1.82s  count-end  2.3
 
-## slide-16  (6.0s)  حالت: scale / pan-right
-   0.24s  شروع تیک شمارنده  3
-   0.34s  ووش (ورود عنوان)  Standing Alone
-   0.96s  پایان شمارش (دینگ)  3
+## slide-16  (6.3s)  viral_podcast
 
-## slide-17  (6.0s)  حالت: scale / breathe
-   0.28s  ووش (ورود عنوان)  Match a line on a card. Alone 
-   0.32s  ورود نرم کارت‌ها  
-   0.40s  پاپ (حباب/نشان)  123 people
-   0.51s  شروع تیک شمارنده  1
-   0.62s  شروع تیک شمارنده  36.8
-   1.49s  پایان شمارش (دینگ)  1
-   1.60s  پایان شمارش (دینگ)  36.8
+## slide-17  (5.9s)  kinetic_text
+    0.15s  tick  WHAT ASKERS MISS
+    0.22s  whoosh  How uncomfortable it feels to 
+    0.62s  whoosh-subtle  Flynn & Lake (2008), JPSP 95(1
+    0.87s  whoosh-subtle  line
 
-## slide-18  (6.0s)  حالت: slide / depth
-   0.22s  ووش (ورود عنوان)  Errors by size of the wrong ma
-   0.41s  شروع تیک شمارنده  3.6
-   0.52s  شروع تیک شمارنده  13.6
-   0.63s  شروع تیک شمارنده  31.8
-   1.39s  پایان شمارش (دینگ)  3.6
-   1.50s  پایان شمارش (دینگ)  13.6
-   1.61s  پایان شمارش (دینگ)  31.8
+## slide-18  (5.0s)  viral_podcast
 
-## slide-19  (6.0s)  حالت: rise / depth
+## slide-19  (8.4s)  split_compare
+    0.15s  tick  FLIP THE CAMERA
+    0.22s  whoosh  Two sides of a no
+    0.32s  card  01The person askingFlynn & Lak
+    0.42s  card  02The person saying noGivi & K
+    0.50s  ding  VS
 
-## slide-20  (6.0s)  حالت: slide / zoom-out
-   0.22s  ووش (ورود عنوان)  Not every silence comes from s
-   0.32s  ورود نرم کارت‌ها  
+## slide-20  (4.0s)  lower_third
+    0.38s  ding  STUDY · 2024
+    0.38s  card  Givi & Kirk (2024)"Saying no" 
+    0.50s  whoosh-subtle  line
+    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
 
-## slide-21  (6.0s)  حالت: rise / depth
-   0.22s  ووش (ورود عنوان)  Three ideas to try (not tested
-   0.32s  ورود نرم کارت‌ها  
+## slide-21  (8.4s)  waffle_chart
+    0.15s  tick  PILOT SURVEY · 51 PEOPLE
+    0.22s  whoosh  Said yes to an invitation they
+    0.56s  card  
+    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
+    0.86s  count-start  77
+    1.99s  pop  spring
+    2.09s  count-end  77
 
-## slide-22  (6.0s)  حالت: rise / zoom-out
+## slide-22  (4.0s)  viral_podcast
 
-## slide-23  (6.0s)  حالت: blur / pan-left
-   0.22s  ووش (ورود عنوان)  AI Confidence vs. Independent 
+## slide-23  (5.9s)  big_number
+    0.15s  shutter  
+    0.15s  tick  2024 · FIVE STUDIES
+    0.30s  count-start  2000
+    0.47s  whoosh  participants across five studi
+    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
+    1.19s  count-end  2000
+
+## slide-24  (11.8s)  three_cards
+    0.22s  whoosh  The real couples study
+    0.32s  card  01One partner wrote a real inv
+    0.42s  card  02The other was told to declin
+    0.52s  card  03Both reported their reaction
+    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
+
+## slide-25  (7.6s)  viral_podcast
+
+## slide-26  (5.9s)  viral_podcast
+
+## slide-27  (8.4s)  viral_podcast
+
+## slide-28  (6.3s)  split_compare
+    0.15s  tick  THE MIND GAP
+    0.22s  whoosh  What decliners expect vs what 
+    0.32s  card  01You expectThey focus on the 
+    0.42s  card  02Inviters reportThey think ab
+    0.50s  ding  VS
+    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
+
+## slide-29  (10.1s)  bullet_list
+    0.15s  tick  KEEP THE SCOPE IN MIND
+    0.22s  whoosh  What Givi & Kirk tested
+    0.31s  shutter  
+    0.32s  card  01Mostly everyday, low-stakes 
+    0.42s  card  02Many scenario studies + one 
+    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
+
+## slide-30  (8.4s)  bullet_list
+    0.15s  tick  LIMITS
+    0.22s  whoosh  What it didn't test
+    0.32s  card  01No long-term relationship tr
+    0.42s  card  02Big life events or other cul
+
+## slide-31  (7.2s)  quote_card
+    0.15s  tick  TAKEAWAY · FORCE 1
+    0.28s  whoosh  With everyday invitations, we 
+    0.29s  shutter  
+    0.32s  card  “With everyday invitations, we
+
+## slide-32  (4.2s)  viral_podcast
+
+## slide-33  (4.2s)  chapter_card
+    0.15s  tick  FORCE 02
+    0.22s  whoosh  Boundary vs. Principle
+    0.36s  swish  draw
+
+## slide-34  (9.7s)  viral_podcast
+
+## slide-35  (4.2s)  viral_podcast
+
+## slide-36  (5.0s)  split_compare
+    0.15s  tick  A SIMPLE PUZZLE
+    0.22s  whoosh  Why vanilla doesn't start an a
+    0.32s  card  01VanillaYour personal taste
+    0.42s  card  02ChocolateNo verdict on their
+    0.50s  ding  VS
+
+## slide-37  (8.0s)  kinetic_text
+    0.15s  tick  THE CORE IDEA
+    0.22s  whoosh  A personal boundary tells peop
+    0.98s  whoosh-subtle  line
+
+## slide-38  (5.5s)  quote_card
+    0.15s  tick  THE CORE IDEA
+    0.28s  whoosh  A personal boundary tells peop
+    0.29s  shutter  
+    0.32s  card  “A personal boundary tells peo
+
+## slide-39  (10.1s)  viral_podcast
+
+## slide-40  (7.6s)  viral_podcast
+
+## slide-41  (4.6s)  pull_quote
+    0.15s  tick  IN THE GROUP CHAT
+    0.36s  whoosh  “Come on, it's just a joke.”
+    0.46s  ding  «
+    1.25s  whoosh-subtle  line
+    1.40s  whoosh-subtle  A coworkerreplying to the one 
+
+## slide-42  (6.3s)  split_compare
+    0.15s  tick  TWO REAL MOMENTS
+    0.22s  whoosh  Boundary or principle?
+    0.32s  card  01Personal limit"I'm skipping 
+    0.42s  card  02Principled standRefusing to 
+    0.50s  ding  VS
+
+## slide-43  (9.3s)  lower_third
+    0.38s  ding  A LENS · 1959
+    0.38s  card  Erving GoffmanThe Presentation
+    0.50s  whoosh-subtle  line
+    0.62s  whoosh-subtle  Goffman (1959), The Presentati
+
+## slide-44  (4.0s)  viral_podcast
+
+## slide-45  (6.3s)  viral_podcast
+
+## slide-46  (6.3s)  split_compare
+    0.15s  tick  GOFFMAN'S LENS (1959)
+    0.22s  whoosh  Front stage, back stage
+    0.32s  card  01Front stageBefore an audienc
+    0.42s  card  02Back stageAway from the audi
+    0.50s  ding  VS
+    0.62s  whoosh-subtle  Goffman (1959), The Presentati
+    0.70s  whoosh-subtle  Our interpretation — not a lab
+
+## slide-47  (5.9s)  viral_podcast
+
+## slide-48  (6.3s)  pull_quote
+    0.15s  tick  GOFFMAN'S TERM
+    0.36s  whoosh  “The definition of the situati
+    0.46s  ding  «
+    1.20s  whoosh-subtle  line
+    1.35s  whoosh-subtle  Erving Goffman (1959)the share
+
+## slide-49  (5.9s)  viral_podcast
+
+## slide-50  (5.0s)  hook_title
+    0.15s  tick  THE NEXT QUESTION
+    0.22s  whoosh  When does a brief pause
+    0.63s  whoosh  turn into resentment?
+
+## slide-51  (9.3s)  lower_third
+    0.38s  ding  "MORAL REBELS" · 2008
+    0.38s  card  Monin, Sawyer & Marquez (2008)
+    0.50s  whoosh-subtle  line
+    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
+
+## slide-52  (5.9s)  viral_podcast
+
+## slide-53  (7.6s)  split_compare
+    0.15s  tick  STUDY 1 · THE SPEECH
+    0.22s  whoosh  Who liked the rebel?
+    0.32s  card  01Went alongDisliked the peer 
+    0.42s  card  02Outside observersPreferred t
+    0.50s  ding  VS
+    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
+    0.70s  whoosh-subtle  Study 1 · groups were not rand
+
+## slide-54  (9.3s)  image_text
+    0.15s  shutter  
+    0.15s  tick  STUDY 2
+    0.22s  whoosh  Pick the likely burglar — out 
+    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
+
+## slide-55  (8.4s)  punch_in
+    0.15s  tick  STUDY 2 · THE REBEL
+    0.22s  whoosh  He *refused*
+
+## slide-56  (8.4s)  viral_podcast
+
+## slide-57  (6.7s)  two_source_compare
+    0.15s  tick  STUDY 2 · RESULTS
+    0.22s  whoosh  A smaller gap this time
+    0.32s  card  WENT ALONGCASE 01Tended to lik
+    0.42s  card  OUTSIDE OBSERVERSCASE 02Rated 
+    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
+
+## slide-58  (6.7s)  viral_podcast
+
+## slide-59  (9.3s)  kinetic_text
+    0.15s  tick  STUDY 3
+    0.22s  whoosh  They expected the rebel to loo
+    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
+    0.98s  whoosh-subtle  line
+
+## slide-60  (7.6s)  image_text
+    0.15s  shutter  
+    0.15s  tick  STUDY 4
+    0.22s  whoosh  Writing about a personal value
+    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
+
+## slide-61  (7.2s)  bullet_list
+    0.15s  tick  TWO LIMITS
+    0.22s  whoosh  Treat this with care
+    0.32s  card  01Morally charged tasks — not 
+
+## slide-62  (8.9s)  fact_check
+    0.15s  tick  REPLICATION · STUDY 4
+    0.22s  whoosh  Writing about a personal value
+    0.32s  card  THE CLAIMWriting about a perso
+    0.50s  tick  THE EVIDENCE
+    0.56s  card  THE EVIDENCEA later online rep
+    0.62s  whoosh-subtle  Holubar (2015) OSF a4fmg · Mon
+    0.74s  stamp  نیمه‌درست
+
+## slide-63  (9.3s)  two_source_compare
+    0.15s  tick  WHY IT'S DISPUTED
+    0.22s  whoosh  Treat that finding with cautio
+    0.32s  card  ORIGINAL · 2008CASE 01Lab expe
+    0.42s  card  REPLICATION · 2015CASE 02Onlin
+    0.62s  whoosh-subtle  Holubar (2015) · Monin (2015) 
+    0.76s  whoosh-subtle  So treat that finding with cau
+
+## slide-64  (8.4s)  chapter_card
+    0.15s  tick  FORCE 03
+    0.22s  whoosh  Standing Alone
+    0.36s  swish  draw
+
+## slide-65  (8.4s)  viral_podcast
+
+## slide-66  (9.3s)  lower_third
+    0.38s  ding  CLASSIC · 1955
+    0.38s  card  Solomon AschLine tests, early 
+    0.50s  whoosh-subtle  line
+    0.62s  whoosh-subtle  Illustration (AI-generated, no
+
+## slide-67  (4.2s)  viral_podcast
+
+## slide-68  (7.2s)  big_number
+    0.15s  shutter  
+    0.15s  tick  ORDINARY CONDITIONS
+    0.30s  count-start  1
+    0.47s  whoosh  wrong answers — the task was o
+    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
+    1.19s  count-end  1
+
+## slide-69  (8.9s)  viral_podcast
+
+## slide-70  (5.0s)  big_number
+    0.15s  tick  UNDER GROUP PRESSURE
+    0.30s  count-start  36.8
+    0.47s  whoosh  of those test answers turned w
+    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
+    1.19s  count-end  36.8
+
+## slide-71  (6.7s)  mistake_vs_correct
+    0.15s  tick  READ THE NUMBER RIGHT
+    0.22s  whoosh  36.8% of answers — not people
+    0.32s  card  ✕Not this"36.8% of people conf
+    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
+    0.66s  card  ✓This36.8% of the test answers
+    0.87s  whoosh-subtle  strike
+    0.94s  strike  "36.8% of people conformed"
+
+## slide-72  (10.0s)  percentage_ring
+    0.15s  tick  ASCH (1955) · PEOPLE
+    0.22s  whoosh  How many people ever went alon
+    0.42s  card  
+    0.52s  card  
+    0.55s  swish  meter-arc
+    0.55s  count-start  25
+    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
+    0.62s  whoosh-subtle  Approximate shares of particip
+    0.83s  swish  meter-arc
+    0.83s  count-start  75
+    1.70s  count-end  25
+    1.98s  count-end  75
+    2.33s  whoosh-subtle  Approximate shares of particip
+    2.43s  whoosh-subtle  منبع: Asch (1955), Scientific 
+
+## slide-73  (8.0s)  big_number
+    0.15s  shutter  
+    0.15s  tick  ONE WRONG OPPONENT
+    0.30s  count-start  3.6
+    0.47s  whoosh  errors with one wrong voice
+    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
+    1.19s  count-end  3.6
+
+## slide-74  (6.7s)  stat_bars
+    0.15s  tick  ASCH (1955)
+    0.22s  whoosh  Errors by size of the wrong ma
+    0.32s  card  011 opponent
+    0.42s  card  022 opponents
+    0.52s  card  033 opponents
+    0.62s  count-start  3.6
+    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
+    0.72s  count-start  13.6
+    0.76s  whoosh-subtle  share of answers that were wro
+    0.82s  count-start  31.8
+    1.20s  count-end  3.6
+    1.30s  count-end  13.6
+    1.40s  count-end  31.8
+
+## slide-75  (4.6s)  kinetic_text
+    0.15s  tick  THE PLATEAU
+    0.22s  whoosh  After three voices, bigger maj
+    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
+    0.98s  whoosh-subtle  line
+
+## slide-76  (8.4s)  viral_podcast
+
+## slide-77  (9.3s)  big_number
+    0.15s  shutter  
+    0.15s  tick  THREE AGREE · YOU'RE THE FOURT
+    0.30s  count-start  3
+    0.47s  whoosh  people can start to feel like 
+    1.19s  count-end  3
+
+## slide-78  (8.9s)  punch_in
+    0.15s  tick  THE ALLY EFFECT
+    0.22s  whoosh  *ONE* TRUTHFUL PARTNER
+    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
+
+## slide-79  (10.1s)  quote_card
+    0.15s  tick  IN OUR VIEW
+    0.28s  whoosh  Even one person breaking a una
+    0.29s  shutter  
+    0.32s  card  “Even one person breaking a un
+
+## slide-80  (7.2s)  viral_podcast
+
+## slide-81  (11.0s)  split_compare
+    0.15s  tick  CHECK YOURSELF
+    0.22s  whoosh  Two ways it goes wrong
+    0.32s  card  01Silence from fearBending to 
+    0.42s  card  02A sharp refusalTrying to mak
+    0.50s  ding  VS
+
+## slide-82  (6.7s)  three_cards
+    0.22s  whoosh  Tell them apart
+    0.32s  card  01FearHiding · going along
+    0.42s  card  02A limitA clear personal boun
+    0.52s  card  03A principleActing on values
+
+## slide-83  (6.3s)  chapter_card
+    0.15s  tick  PART 05
+    0.22s  whoosh  Saying "No" Calmly
+    0.36s  swish  draw
+
+## slide-84  (10.1s)  bullet_list
+    0.15s  tick  NOT TESTED IN THE STUDIES
+    0.22s  whoosh  Three ideas to try
+    0.31s  shutter  
+    0.32s  card  01Pair a limit with a warm phr
+    0.42s  card  02State your limit, not their 
+    0.52s  card  03Let the pause settle calmly
+
+## slide-85  (10.1s)  kinetic_text
+    0.15s  tick  IDEA 1 · UNTESTED
+    0.22s  whoosh  Pair a limit with a warm phras
+    0.87s  whoosh-subtle  line
+
+## slide-86  (10.6s)  kinetic_text
+    0.15s  tick  WARM LINES TO TRY
+    0.22s  whoosh  "I'm good, thanks — you all go
+    0.93s  whoosh-subtle  line
+
+## slide-87  (9.7s)  mistake_vs_correct
+    0.15s  tick  IDEA 2 · UNTESTED
+    0.22s  whoosh  State your limit, not their fl
+    0.32s  card  ✕Their flaw"I don't waste time
+    0.66s  card  ✓Your limit"I'm taking a break
+    0.87s  whoosh-subtle  strike
+    0.94s  strike  "I don't waste time online."
+
+## slide-88  (5.9s)  viral_podcast
+
+## slide-89  (8.9s)  image_text
+    0.15s  shutter  
+    0.15s  tick  CONTEXT MATTERS
+    0.22s  whoosh  Stakes and culture
+
+## slide-90  (5.9s)  viral_podcast
+
+## slide-91  (10.6s)  kinetic_text
+    0.15s  tick  IDEA 3 · UNTESTED
+    0.22s  whoosh  The pause just means the scrip
+    0.87s  whoosh-subtle  line
+
+## slide-92  (9.3s)  quote_card
+    0.15s  tick  THE GOAL
+    0.28s  whoosh  Make your limit clear — withou
+    0.29s  shutter  
+    0.32s  card  “Make your limit clear — witho
+
+## slide-93  (8.4s)  kinetic_text
+    0.15s  tick  BACK AT THE TABLE
+    0.22s  whoosh  "I'm good, thanks — no coffee 
+    0.93s  whoosh-subtle  line
+
+## slide-94  (8.4s)  viral_podcast
+
+## slide-95  (7.6s)  viral_podcast
+
+## slide-96  (8.0s)  viral_podcast
+
+## slide-97  (5.9s)  title_card
+    0.15s  tick  NEXT ON ENGLISH CONVEY
+    0.22s  whoosh  AI Confidence vs. Independent 
+
+## slide-98  (11.3s)  podcast_question
+    0.15s  tick  COMMENT BELOW
+    0.15s  tick  English Convey
+    0.22s  whoosh  When did you last say "yes" ju
+    0.32s  card  COMMENT BELOWEnglish ConveyWhe
