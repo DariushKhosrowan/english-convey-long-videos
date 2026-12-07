@@ -33,7 +33,7 @@ screen), never their layouts, typefaces, logos, music, or footage.
 - **Type**: Vazirmatn (stage face, Latin + Persian glyphs) heavy weights for heroes/numbers; a serif
   (Liberation Serif / Georgia) for quotes; JetBrains Mono for data labels and citations. Big sizes: hero 78 px,
   numbers 190 px, body 32 px at 1080p.
-- **Texture**: film grain on (`film_grain: true`), soft vignette and a background dim so text always reads. Editorial "vox" easing
+- **Texture**: very subtle animated grain + vignette from the cinematic layer (§7), soft vignette and a background dim so text always reads. Editorial "vox" easing
   (fast out, long settle); no bouncy cartoon motion.
 - **Photos**: real, documentary-feeling, 16:9, no text or watermarks inside the image. Licensed sources only —
   Wikimedia Commons (`wm-*`) and episode images; every file is listed in `slides/img/LICENSES.md`.
@@ -44,8 +44,7 @@ screen), never their layouts, typefaces, logos, music, or footage.
   not hidden (e.g. Monin 2008 replication notes).
 
 ## 5. Sound
-- Per-slide cues in `slides/sound_cues.txt`: `whoosh` / `whoosh-subtle` on transitions, `tick` on count-ups and
-  list items, `pop` on badges, `ding` on key reveals. Keep SFX under the voice (duck −12 dB or more); low bed music
+- Cue sheet `slides/sound_cues.txt` (absolute reel time + beat-local time): see §7 for the cinematic-edit cues. Keep SFX under the voice (duck −12 dB or more); low bed music
   only between chapters.
 
 ## 6. Recording: presenter hidden
@@ -53,3 +52,39 @@ screen), never their layouts, typefaces, logos, music, or footage.
   The voice is still recorded in OBS while the host reads the teleprompter (`prompter.html`), stepping one beat
   per slide. Toggle with `--presenter visible|hidden` on `khordegir build` / `khordegir stills` or in the
   editor / OBS console.
+
+## 7. Cinematic edit (v3, 2026-12-07) — "an edit, not a slideshow"
+The deck is played as **one continuous animated edit** (`edit_style: cinematic`, engine `khordegir/stage/cine.js`).
+The viewer must never see a slide boundary. Rules (from the creative-director critique, Reply 2):
+- **No slide chrome.** No chapter rail, slide counter, card frames/borders/panels, flat navy pages. Photos sit
+  feathered in the frame; beats without a photo get a blurred photo plate as a depth layer. Sparse layouts are
+  re-composed to the optical centre (purposeful empty space, not unfinished space).
+- **A camera on every beat**, with a personality per act: Act 1 warm handheld · Act 2 subjective (drift, slight
+  dutch, depth) · Act 3 observational (locked-off tracks) · Act 4 symmetric group · Act 5 steady and confident.
+  Multiplane parallax (background plate vs subject vs near bokeh), depth-of-field racks out as words land.
+- **Text arrives word by word on the narration** (word time = its position in `say` at ~150 wpm); the gold
+  emphasis word punches; title/hook/chapter key words kick the camera once. Gold only for the insight or the
+  surprising number — not every adjective.
+- **Transitions are motivated and varied** (never the same twice in a row): match cut / continuous camera
+  inside one photo (`shot:` + `continues: true`), whip pan with motion blur, zoom-through, shape/mask reveal,
+  light leak (≤ 1 in 6), film burn + letterbox title sequence on chapter changes, RGB glitch (≤ 1 in 14, data
+  beats only), **hard cut after a (pause)**, shared-element carry (a word of the outgoing headline flies into
+  the same word of the next), dim-to-black into the next-episode teaser. Choose per beat with
+  `cine_transition:`; otherwise the engine chooses deterministically.
+- **Continuous scenes**: beats 1–5 are one shot inside `cafe-friends.jpg` (table detail → pull back → the phone
+  → track across the three → whip to the fourth friend → slow push on her face); 76–77 and 93–94 return to the
+  same table (ending callback). 13–15 are one number animation (7.2 collapses into 2.3 → ≈3×); 40–42 one
+  group-chat thread; 62–63 one evidence desk; 67–74 one Asch demonstration.
+- **Never more than two identical compositions in a row** (`khordegir lint` warns; a beat that `continues` the
+  previous shot is the same scene).
+- **Data is demonstrated, not carded**: `number_morph`, `evidence_doc` (the caveat — e.g. *51 people, pilot* —
+  pinned as large as the number and never animated away), `evidence_split` (original vs replication),
+  `asch_lines` (try-it test, group answering one by one, answers-vs-people tiles, sequential bars),
+  `group_chat` (real messaging UI, typing indicators, silence). Readability floor on 1080p: body ≥ 30 px,
+  captions/sources ≥ 23 px.
+- **Sound follows the cuts**: whoosh on whips, swish on masks, riser *into* chapter burns (starts ~1.4 s before
+  the cut), low boom on chapter titles and key numbers, typing/pop on chat messages, countdown beeps on the
+  Asch test. No whoosh on every cut — match cuts and continuous moves are felt, not heard. Full cue sheet on the
+  reel clock: `slides/sound_cues.txt`.
+- Preview the edit: `python3 -m khordegir reel $SLIDES --from 1 --to 11` (continuous MP4 + cue sheet). The live
+  OBS stage applies the same transitions when stepping with PageDown (no dim/hard swap).

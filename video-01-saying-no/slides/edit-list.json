@@ -1,0 +1,884 @@
+[
+ {
+  "index": 1,
+  "start": 0.0,
+  "duration": 3.25,
+  "template": "viral_podcast",
+  "transition": "none",
+  "camera": "push-in",
+  "act_camera": "handheld"
+ },
+ {
+  "index": 2,
+  "start": 3.25,
+  "duration": 4.85,
+  "template": "viral_podcast",
+  "transition": "match",
+  "camera": "pull-back",
+  "act_camera": "handheld"
+ },
+ {
+  "index": 3,
+  "start": 8.1,
+  "duration": 3.0,
+  "template": "viral_podcast",
+  "transition": "match",
+  "camera": "push-in",
+  "act_camera": "handheld"
+ },
+ {
+  "index": 4,
+  "start": 11.1,
+  "duration": 4.05,
+  "template": "viral_podcast",
+  "transition": "match",
+  "camera": "pull-back",
+  "act_camera": "handheld"
+ },
+ {
+  "index": 5,
+  "start": 15.15,
+  "duration": 5.85,
+  "template": "viral_podcast",
+  "transition": "cut",
+  "camera": "push-in",
+  "act_camera": "handheld"
+ },
+ {
+  "index": 6,
+  "start": 21.0,
+  "duration": 6.85,
+  "template": "viral_podcast",
+  "transition": "cut",
+  "camera": "lock",
+  "act_camera": "handheld"
+ },
+ {
+  "index": 7,
+  "start": 27.85,
+  "duration": 4.05,
+  "template": "hook_title",
+  "transition": "zoom",
+  "camera": "pull-back",
+  "act_camera": "handheld"
+ },
+ {
+  "index": 8,
+  "start": 31.9,
+  "duration": 8.05,
+  "template": "title_card",
+  "transition": "mask",
+  "camera": "track",
+  "act_camera": "handheld"
+ },
+ {
+  "index": 9,
+  "start": 39.95,
+  "duration": 3.65,
+  "template": "viral_podcast",
+  "transition": "whip",
+  "camera": "pull-back",
+  "act_camera": "handheld"
+ },
+ {
+  "index": 10,
+  "start": 43.6,
+  "duration": 6.05,
+  "template": "three_cards",
+  "transition": "leak",
+  "camera": "push-in",
+  "act_camera": "handheld"
+ },
+ {
+  "index": 11,
+  "start": 49.65,
+  "duration": 7.65,
+  "template": "chapter_card",
+  "transition": "burn",
+  "camera": "crane",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 12,
+  "start": 57.3,
+  "duration": 8.05,
+  "template": "lower_third",
+  "transition": "mask",
+  "camera": "dutch",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 13,
+  "start": 65.35,
+  "duration": 5.25,
+  "template": "number_morph",
+  "transition": "glitch",
+  "camera": "push-in",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 14,
+  "start": 70.6,
+  "duration": 5.25,
+  "template": "number_morph",
+  "transition": "match",
+  "camera": "dutch",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 15,
+  "start": 75.85,
+  "duration": 5.25,
+  "template": "number_morph",
+  "transition": "match",
+  "camera": "push-in",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 16,
+  "start": 81.1,
+  "duration": 5.25,
+  "template": "viral_podcast",
+  "transition": "mask",
+  "camera": "dutch",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 17,
+  "start": 86.35,
+  "duration": 4.85,
+  "template": "kinetic_text",
+  "transition": "zoom",
+  "camera": "crane",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 18,
+  "start": 91.2,
+  "duration": 4.05,
+  "template": "viral_podcast",
+  "transition": "whip",
+  "camera": "push-in",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 19,
+  "start": 95.25,
+  "duration": 7.25,
+  "template": "split_compare",
+  "transition": "mask",
+  "camera": "dutch",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 20,
+  "start": 102.5,
+  "duration": 3.0,
+  "template": "lower_third",
+  "transition": "leak",
+  "camera": "crane",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 21,
+  "start": 105.5,
+  "duration": 7.25,
+  "template": "evidence_doc",
+  "transition": "whip",
+  "camera": "dutch",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 22,
+  "start": 112.75,
+  "duration": 3.0,
+  "template": "viral_podcast",
+  "transition": "mask",
+  "camera": "push-in",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 23,
+  "start": 115.75,
+  "duration": 4.85,
+  "template": "big_number",
+  "transition": "zoom",
+  "camera": "crane",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 24,
+  "start": 120.6,
+  "duration": 10.45,
+  "template": "three_cards",
+  "transition": "whip",
+  "camera": "dutch",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 25,
+  "start": 131.05,
+  "duration": 6.45,
+  "template": "group_chat",
+  "transition": "mask",
+  "camera": "crane",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 26,
+  "start": 137.5,
+  "duration": 4.85,
+  "template": "viral_podcast",
+  "transition": "zoom",
+  "camera": "dutch",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 27,
+  "start": 142.35,
+  "duration": 7.25,
+  "template": "viral_podcast",
+  "transition": "match",
+  "camera": "push-in",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 28,
+  "start": 149.6,
+  "duration": 5.25,
+  "template": "split_compare",
+  "transition": "mask",
+  "camera": "dutch",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 29,
+  "start": 154.85,
+  "duration": 8.85,
+  "template": "bullet_list",
+  "transition": "leak",
+  "camera": "push-in",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 30,
+  "start": 163.7,
+  "duration": 7.25,
+  "template": "bullet_list",
+  "transition": "whip",
+  "camera": "dutch",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 31,
+  "start": 170.95,
+  "duration": 6.05,
+  "template": "kinetic_text",
+  "transition": "mask",
+  "camera": "crane",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 32,
+  "start": 177.0,
+  "duration": 3.25,
+  "template": "viral_podcast",
+  "transition": "zoom",
+  "camera": "dutch",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 33,
+  "start": 180.25,
+  "duration": 3.25,
+  "template": "chapter_card",
+  "transition": "burn",
+  "camera": "crane",
+  "act_camera": "subjective"
+ },
+ {
+  "index": 34,
+  "start": 183.5,
+  "duration": 8.45,
+  "template": "viral_podcast",
+  "transition": "burn",
+  "camera": "track",
+  "act_camera": "observational"
+ },
+ {
+  "index": 35,
+  "start": 191.95,
+  "duration": 3.25,
+  "template": "viral_podcast",
+  "transition": "match",
+  "camera": "crane",
+  "act_camera": "observational"
+ },
+ {
+  "index": 36,
+  "start": 195.2,
+  "duration": 4.05,
+  "template": "split_compare",
+  "transition": "carry",
+  "camera": "track",
+  "act_camera": "observational"
+ },
+ {
+  "index": 37,
+  "start": 199.25,
+  "duration": 6.85,
+  "template": "kinetic_text",
+  "transition": "zoom",
+  "camera": "pull-back",
+  "act_camera": "observational"
+ },
+ {
+  "index": 38,
+  "start": 206.1,
+  "duration": 4.45,
+  "template": "kinetic_text",
+  "transition": "mask",
+  "camera": "track",
+  "act_camera": "observational"
+ },
+ {
+  "index": 39,
+  "start": 210.55,
+  "duration": 8.85,
+  "template": "viral_podcast",
+  "transition": "whip",
+  "camera": "crane",
+  "act_camera": "observational"
+ },
+ {
+  "index": 40,
+  "start": 219.4,
+  "duration": 6.45,
+  "template": "group_chat",
+  "transition": "zoom",
+  "camera": "pull-back",
+  "act_camera": "observational"
+ },
+ {
+  "index": 41,
+  "start": 225.85,
+  "duration": 3.65,
+  "template": "group_chat",
+  "transition": "match",
+  "camera": "track",
+  "act_camera": "observational"
+ },
+ {
+  "index": 42,
+  "start": 229.5,
+  "duration": 5.25,
+  "template": "group_chat",
+  "transition": "match",
+  "camera": "pull-back",
+  "act_camera": "observational"
+ },
+ {
+  "index": 43,
+  "start": 234.75,
+  "duration": 8.05,
+  "template": "lower_third",
+  "transition": "whip",
+  "camera": "crane",
+  "act_camera": "observational"
+ },
+ {
+  "index": 44,
+  "start": 242.8,
+  "duration": 3.0,
+  "template": "viral_podcast",
+  "transition": "mask",
+  "camera": "pull-back",
+  "act_camera": "observational"
+ },
+ {
+  "index": 45,
+  "start": 245.8,
+  "duration": 5.25,
+  "template": "viral_podcast",
+  "transition": "zoom",
+  "camera": "track",
+  "act_camera": "observational"
+ },
+ {
+  "index": 46,
+  "start": 251.05,
+  "duration": 5.25,
+  "template": "split_compare",
+  "transition": "carry",
+  "camera": "crane",
+  "act_camera": "observational"
+ },
+ {
+  "index": 47,
+  "start": 256.3,
+  "duration": 4.85,
+  "template": "viral_podcast",
+  "transition": "mask",
+  "camera": "track",
+  "act_camera": "observational"
+ },
+ {
+  "index": 48,
+  "start": 261.15,
+  "duration": 5.25,
+  "template": "pull_quote",
+  "transition": "whip",
+  "camera": "crane",
+  "act_camera": "observational"
+ },
+ {
+  "index": 49,
+  "start": 266.4,
+  "duration": 4.85,
+  "template": "viral_podcast",
+  "transition": "zoom",
+  "camera": "pull-back",
+  "act_camera": "observational"
+ },
+ {
+  "index": 50,
+  "start": 271.25,
+  "duration": 4.05,
+  "template": "hook_title",
+  "transition": "mask",
+  "camera": "crane",
+  "act_camera": "observational"
+ },
+ {
+  "index": 51,
+  "start": 275.3,
+  "duration": 8.05,
+  "template": "lower_third",
+  "transition": "whip",
+  "camera": "track",
+  "act_camera": "observational"
+ },
+ {
+  "index": 52,
+  "start": 283.35,
+  "duration": 4.85,
+  "template": "viral_podcast",
+  "transition": "zoom",
+  "camera": "pull-back",
+  "act_camera": "observational"
+ },
+ {
+  "index": 53,
+  "start": 288.2,
+  "duration": 6.45,
+  "template": "split_compare",
+  "transition": "leak",
+  "camera": "track",
+  "act_camera": "observational"
+ },
+ {
+  "index": 54,
+  "start": 294.65,
+  "duration": 8.05,
+  "template": "image_text",
+  "transition": "mask",
+  "camera": "crane",
+  "act_camera": "observational"
+ },
+ {
+  "index": 55,
+  "start": 302.7,
+  "duration": 7.25,
+  "template": "punch_in",
+  "transition": "zoom",
+  "camera": "pull-back",
+  "act_camera": "observational"
+ },
+ {
+  "index": 56,
+  "start": 309.95,
+  "duration": 7.25,
+  "template": "viral_podcast",
+  "transition": "whip",
+  "camera": "crane",
+  "act_camera": "observational"
+ },
+ {
+  "index": 57,
+  "start": 317.2,
+  "duration": 5.65,
+  "template": "two_source_compare",
+  "transition": "mask",
+  "camera": "track",
+  "act_camera": "observational"
+ },
+ {
+  "index": 58,
+  "start": 322.85,
+  "duration": 5.65,
+  "template": "viral_podcast",
+  "transition": "zoom",
+  "camera": "crane",
+  "act_camera": "observational"
+ },
+ {
+  "index": 59,
+  "start": 328.5,
+  "duration": 8.05,
+  "template": "kinetic_text",
+  "transition": "whip",
+  "camera": "track",
+  "act_camera": "observational"
+ },
+ {
+  "index": 60,
+  "start": 336.55,
+  "duration": 6.45,
+  "template": "image_text",
+  "transition": "leak",
+  "camera": "crane",
+  "act_camera": "observational"
+ },
+ {
+  "index": 61,
+  "start": 343.0,
+  "duration": 6.05,
+  "template": "bullet_list",
+  "transition": "mask",
+  "camera": "track",
+  "act_camera": "observational"
+ },
+ {
+  "index": 62,
+  "start": 349.05,
+  "duration": 7.65,
+  "template": "evidence_split",
+  "transition": "zoom",
+  "camera": "pull-back",
+  "act_camera": "observational"
+ },
+ {
+  "index": 63,
+  "start": 356.7,
+  "duration": 8.05,
+  "template": "evidence_split",
+  "transition": "match",
+  "camera": "crane",
+  "act_camera": "observational"
+ },
+ {
+  "index": 64,
+  "start": 364.75,
+  "duration": 7.25,
+  "template": "chapter_card",
+  "transition": "burn",
+  "camera": "push-in",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 65,
+  "start": 372.0,
+  "duration": 7.25,
+  "template": "viral_podcast",
+  "transition": "carry",
+  "camera": "pull-back",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 66,
+  "start": 379.25,
+  "duration": 8.05,
+  "template": "lower_third",
+  "transition": "mask",
+  "camera": "push-in",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 67,
+  "start": 387.3,
+  "duration": 3.25,
+  "template": "asch_lines",
+  "transition": "whip",
+  "camera": "pull-back",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 68,
+  "start": 390.55,
+  "duration": 6.05,
+  "template": "asch_lines",
+  "transition": "match",
+  "camera": "push-in",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 69,
+  "start": 396.6,
+  "duration": 7.65,
+  "template": "asch_lines",
+  "transition": "zoom",
+  "camera": "pull-back",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 70,
+  "start": 404.25,
+  "duration": 4.05,
+  "template": "asch_lines",
+  "transition": "leak",
+  "camera": "push-in",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 71,
+  "start": 408.3,
+  "duration": 5.65,
+  "template": "asch_lines",
+  "transition": "match",
+  "camera": "pull-back",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 72,
+  "start": 413.95,
+  "duration": 8.25,
+  "template": "asch_lines",
+  "transition": "zoom",
+  "camera": "push-in",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 73,
+  "start": 422.2,
+  "duration": 6.85,
+  "template": "asch_lines",
+  "transition": "cut",
+  "camera": "pull-back",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 74,
+  "start": 429.05,
+  "duration": 5.65,
+  "template": "asch_lines",
+  "transition": "match",
+  "camera": "push-in",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 75,
+  "start": 434.7,
+  "duration": 3.65,
+  "template": "kinetic_text",
+  "transition": "mask",
+  "camera": "pull-back",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 76,
+  "start": 438.35,
+  "duration": 7.25,
+  "template": "viral_podcast",
+  "transition": "zoom",
+  "camera": "push-in",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 77,
+  "start": 445.6,
+  "duration": 8.05,
+  "template": "big_number",
+  "transition": "match",
+  "camera": "pull-back",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 78,
+  "start": 453.65,
+  "duration": 7.65,
+  "template": "punch_in",
+  "transition": "mask",
+  "camera": "push-in",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 79,
+  "start": 461.3,
+  "duration": 8.85,
+  "template": "kinetic_text",
+  "transition": "carry",
+  "camera": "pull-back",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 80,
+  "start": 470.15,
+  "duration": 6.05,
+  "template": "viral_podcast",
+  "transition": "zoom",
+  "camera": "push-in",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 81,
+  "start": 476.2,
+  "duration": 9.65,
+  "template": "split_compare",
+  "transition": "mask",
+  "camera": "pull-back",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 82,
+  "start": 485.85,
+  "duration": 5.65,
+  "template": "three_cards",
+  "transition": "whip",
+  "camera": "push-in",
+  "act_camera": "symmetric"
+ },
+ {
+  "index": 83,
+  "start": 491.5,
+  "duration": 5.25,
+  "template": "chapter_card",
+  "transition": "burn",
+  "camera": "pull-back",
+  "act_camera": "steady"
+ },
+ {
+  "index": 84,
+  "start": 496.75,
+  "duration": 8.85,
+  "template": "bullet_list",
+  "transition": "mask",
+  "camera": "crane",
+  "act_camera": "steady"
+ },
+ {
+  "index": 85,
+  "start": 505.6,
+  "duration": 8.85,
+  "template": "kinetic_text",
+  "transition": "whip",
+  "camera": "push-in",
+  "act_camera": "steady"
+ },
+ {
+  "index": 86,
+  "start": 514.45,
+  "duration": 9.25,
+  "template": "group_chat",
+  "transition": "leak",
+  "camera": "crane",
+  "act_camera": "steady"
+ },
+ {
+  "index": 87,
+  "start": 523.7,
+  "duration": 8.45,
+  "template": "group_chat",
+  "transition": "zoom",
+  "camera": "pull-back",
+  "act_camera": "steady"
+ },
+ {
+  "index": 88,
+  "start": 532.15,
+  "duration": 4.85,
+  "template": "viral_podcast",
+  "transition": "whip",
+  "camera": "push-in",
+  "act_camera": "steady"
+ },
+ {
+  "index": 89,
+  "start": 537.0,
+  "duration": 7.65,
+  "template": "image_text",
+  "transition": "mask",
+  "camera": "pull-back",
+  "act_camera": "steady"
+ },
+ {
+  "index": 90,
+  "start": 544.65,
+  "duration": 4.85,
+  "template": "viral_podcast",
+  "transition": "zoom",
+  "camera": "crane",
+  "act_camera": "steady"
+ },
+ {
+  "index": 91,
+  "start": 549.5,
+  "duration": 9.25,
+  "template": "kinetic_text",
+  "transition": "whip",
+  "camera": "pull-back",
+  "act_camera": "steady"
+ },
+ {
+  "index": 92,
+  "start": 558.75,
+  "duration": 8.05,
+  "template": "kinetic_text",
+  "transition": "mask",
+  "camera": "push-in",
+  "act_camera": "steady"
+ },
+ {
+  "index": 93,
+  "start": 566.8,
+  "duration": 7.25,
+  "template": "viral_podcast",
+  "transition": "leak",
+  "camera": "crane",
+  "act_camera": "steady"
+ },
+ {
+  "index": 94,
+  "start": 574.05,
+  "duration": 7.25,
+  "template": "viral_podcast",
+  "transition": "match",
+  "camera": "push-in",
+  "act_camera": "steady"
+ },
+ {
+  "index": 95,
+  "start": 581.3,
+  "duration": 6.45,
+  "template": "viral_podcast",
+  "transition": "dim",
+  "camera": "crane",
+  "act_camera": "steady"
+ },
+ {
+  "index": 96,
+  "start": 587.75,
+  "duration": 6.85,
+  "template": "kinetic_text",
+  "transition": "carry",
+  "camera": "pull-back",
+  "act_camera": "steady"
+ },
+ {
+  "index": 97,
+  "start": 594.6,
+  "duration": 4.85,
+  "template": "title_card",
+  "transition": "zoom",
+  "camera": "push-in",
+  "act_camera": "steady"
+ },
+ {
+  "index": 98,
+  "start": 599.45,
+  "duration": 7.65,
+  "template": "kinetic_text",
+  "transition": "mask",
+  "camera": "pull-back",
+  "act_camera": "steady"
+ }
+]

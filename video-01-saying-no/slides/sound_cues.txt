@@ -1,503 +1,219 @@
-# Sound cues per slide clip (seconds from clip start) — whoosh/pop/tick etc. for the edit or the OBS soundboard.
-
-## slide-01  (4.2s)  viral_podcast
-
-## slide-02  (5.9s)  viral_podcast
-
-## slide-03  (4.0s)  viral_podcast
-
-## slide-04  (5.0s)  kinetic_text
-    0.15s  tick  THE FOURTH FRIEND
-    0.22s  whoosh  "I'm good, thanks."
-    0.65s  whoosh-subtle  line
-
-## slide-05  (7.5s)  viral_podcast
-
-## slide-06  (8.0s)  viral_podcast
-
-## slide-07  (5.0s)  hook_title
-    0.15s  tick  THE QUESTION
-    0.22s  whoosh  Why can two quiet words
-    0.63s  whoosh  make a room freeze?
-
-## slide-08  (9.3s)  title_card
-    0.15s  tick  ENGLISH CONVEY · PSYCHOLOGY
-    0.22s  whoosh  Why Quietly Saying "No" Makes 
-
-## slide-09  (4.6s)  viral_podcast
-
-## slide-10  (7.2s)  three_cards
-    0.22s  whoosh  Three forces behind the pause
-    0.32s  card  01Fear in your head
-    0.42s  card  02Silent judgment
-    0.52s  card  03Group pressure
-
-## slide-11  (8.9s)  chapter_card
-    0.15s  tick  FORCE 01
-    0.22s  whoosh  Fear Inside Your Own Head
-    0.36s  swish  draw
-
-## slide-12  (9.3s)  lower_third
-    0.38s  ding  STUDY · 2008
-    0.38s  card  Flynn & Lake (2008)Columbia st
-    0.50s  whoosh-subtle  line
-    0.62s  whoosh-subtle  Flynn & Lake (2008), JPSP 95(1
-
-## slide-13  (6.3s)  big_number
-    0.15s  shutter  
-    0.15s  tick  THEIR GUESS
-    0.30s  count-start  7.2
-    0.47s  whoosh  people they expected to ask fo
-    0.62s  whoosh-subtle  Flynn & Lake (2008), JPSP 95(1
-    1.19s  count-end  7.2
-
-## slide-14  (6.3s)  big_number
-    0.15s  shutter  
-    0.15s  tick  REALITY
-    0.30s  count-start  2.3
-    0.47s  whoosh  people they actually needed, o
-    0.62s  whoosh-subtle  Flynn & Lake (2008), JPSP 95(1
-    1.19s  count-end  2.3
-
-## slide-15  (8.7s)  study_card
-    0.15s  tick  STUDY · 2008
-    0.21s  tick  Columbia students
-    0.32s  card  Flynn & Lake (2008)Journal of 
-    0.46s  card  Predicted asks
-    0.56s  card  Actual asks
-    0.62s  whoosh-subtle  Flynn & Lake (2008), JPSP 95(1
-    0.72s  whoosh-subtle  Study 2 · averages per partici
-    0.74s  count-start  7.2
-    0.84s  count-start  2.3
-    1.72s  count-end  7.2
-    1.82s  count-end  2.3
-
-## slide-16  (6.3s)  viral_podcast
-
-## slide-17  (5.9s)  kinetic_text
-    0.15s  tick  WHAT ASKERS MISS
-    0.22s  whoosh  How uncomfortable it feels to 
-    0.62s  whoosh-subtle  Flynn & Lake (2008), JPSP 95(1
-    0.87s  whoosh-subtle  line
-
-## slide-18  (5.0s)  viral_podcast
-
-## slide-19  (8.4s)  split_compare
-    0.15s  tick  FLIP THE CAMERA
-    0.22s  whoosh  Two sides of a no
-    0.32s  card  01The person askingFlynn & Lak
-    0.42s  card  02The person saying noGivi & K
-    0.50s  ding  VS
-
-## slide-20  (4.0s)  lower_third
-    0.38s  ding  STUDY · 2024
-    0.38s  card  Givi & Kirk (2024)"Saying no" 
-    0.50s  whoosh-subtle  line
-    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
-
-## slide-21  (8.4s)  waffle_chart
-    0.15s  tick  PILOT SURVEY · 51 PEOPLE
-    0.22s  whoosh  Said yes to an invitation they
-    0.56s  card  
-    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
-    0.86s  count-start  77
-    1.99s  pop  spring
-    2.09s  count-end  77
-
-## slide-22  (4.0s)  viral_podcast
-
-## slide-23  (5.9s)  big_number
-    0.15s  shutter  
-    0.15s  tick  2024 · FIVE STUDIES
-    0.30s  count-start  2000
-    0.47s  whoosh  participants across five studi
-    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
-    1.19s  count-end  2000
-
-## slide-24  (11.8s)  three_cards
-    0.22s  whoosh  The real couples study
-    0.32s  card  01One partner wrote a real inv
-    0.42s  card  02The other was told to declin
-    0.52s  card  03Both reported their reaction
-    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
-
-## slide-25  (7.6s)  viral_podcast
-
-## slide-26  (5.9s)  viral_podcast
-
-## slide-27  (8.4s)  viral_podcast
-
-## slide-28  (6.3s)  split_compare
-    0.15s  tick  THE MIND GAP
-    0.22s  whoosh  What decliners expect vs what 
-    0.32s  card  01You expectThey focus on the 
-    0.42s  card  02Inviters reportThey think ab
-    0.50s  ding  VS
-    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
-
-## slide-29  (10.1s)  bullet_list
-    0.15s  tick  KEEP THE SCOPE IN MIND
-    0.22s  whoosh  What Givi & Kirk tested
-    0.31s  shutter  
-    0.32s  card  01Mostly everyday, low-stakes 
-    0.42s  card  02Many scenario studies + one 
-    0.62s  whoosh-subtle  Givi & Kirk (2024), JPSP 126(6
-
-## slide-30  (8.4s)  bullet_list
-    0.15s  tick  LIMITS
-    0.22s  whoosh  What it didn't test
-    0.32s  card  01No long-term relationship tr
-    0.42s  card  02Big life events or other cul
-
-## slide-31  (7.2s)  quote_card
-    0.15s  tick  TAKEAWAY · FORCE 1
-    0.28s  whoosh  With everyday invitations, we 
-    0.29s  shutter  
-    0.32s  card  “With everyday invitations, we
-
-## slide-32  (4.2s)  viral_podcast
-
-## slide-33  (4.2s)  chapter_card
-    0.15s  tick  FORCE 02
-    0.22s  whoosh  Boundary vs. Principle
-    0.36s  swish  draw
-
-## slide-34  (9.7s)  viral_podcast
-
-## slide-35  (4.2s)  viral_podcast
-
-## slide-36  (5.0s)  split_compare
-    0.15s  tick  A SIMPLE PUZZLE
-    0.22s  whoosh  Why vanilla doesn't start an a
-    0.32s  card  01VanillaYour personal taste
-    0.42s  card  02ChocolateNo verdict on their
-    0.50s  ding  VS
-
-## slide-37  (8.0s)  kinetic_text
-    0.15s  tick  THE CORE IDEA
-    0.22s  whoosh  A personal boundary tells peop
-    0.98s  whoosh-subtle  line
-
-## slide-38  (5.5s)  quote_card
-    0.15s  tick  THE CORE IDEA
-    0.28s  whoosh  A personal boundary tells peop
-    0.29s  shutter  
-    0.32s  card  “A personal boundary tells peo
-
-## slide-39  (10.1s)  viral_podcast
-
-## slide-40  (7.6s)  viral_podcast
-
-## slide-41  (4.6s)  pull_quote
-    0.15s  tick  IN THE GROUP CHAT
-    0.36s  whoosh  “Come on, it's just a joke.”
-    0.46s  ding  «
-    1.25s  whoosh-subtle  line
-    1.40s  whoosh-subtle  A coworkerreplying to the one 
-
-## slide-42  (6.3s)  split_compare
-    0.15s  tick  TWO REAL MOMENTS
-    0.22s  whoosh  Boundary or principle?
-    0.32s  card  01Personal limit"I'm skipping 
-    0.42s  card  02Principled standRefusing to 
-    0.50s  ding  VS
-
-## slide-43  (9.3s)  lower_third
-    0.38s  ding  A LENS · 1959
-    0.38s  card  Erving GoffmanThe Presentation
-    0.50s  whoosh-subtle  line
-    0.62s  whoosh-subtle  Goffman (1959), The Presentati
-
-## slide-44  (4.0s)  viral_podcast
-
-## slide-45  (6.3s)  viral_podcast
-
-## slide-46  (6.3s)  split_compare
-    0.15s  tick  GOFFMAN'S LENS (1959)
-    0.22s  whoosh  Front stage, back stage
-    0.32s  card  01Front stageBefore an audienc
-    0.42s  card  02Back stageAway from the audi
-    0.50s  ding  VS
-    0.62s  whoosh-subtle  Goffman (1959), The Presentati
-    0.70s  whoosh-subtle  Our interpretation — not a lab
-
-## slide-47  (5.9s)  viral_podcast
-
-## slide-48  (6.3s)  pull_quote
-    0.15s  tick  GOFFMAN'S TERM
-    0.36s  whoosh  “The definition of the situati
-    0.46s  ding  «
-    1.20s  whoosh-subtle  line
-    1.35s  whoosh-subtle  Erving Goffman (1959)the share
-
-## slide-49  (5.9s)  viral_podcast
-
-## slide-50  (5.0s)  hook_title
-    0.15s  tick  THE NEXT QUESTION
-    0.22s  whoosh  When does a brief pause
-    0.63s  whoosh  turn into resentment?
-
-## slide-51  (9.3s)  lower_third
-    0.38s  ding  "MORAL REBELS" · 2008
-    0.38s  card  Monin, Sawyer & Marquez (2008)
-    0.50s  whoosh-subtle  line
-    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
-
-## slide-52  (5.9s)  viral_podcast
-
-## slide-53  (7.6s)  split_compare
-    0.15s  tick  STUDY 1 · THE SPEECH
-    0.22s  whoosh  Who liked the rebel?
-    0.32s  card  01Went alongDisliked the peer 
-    0.42s  card  02Outside observersPreferred t
-    0.50s  ding  VS
-    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
-    0.70s  whoosh-subtle  Study 1 · groups were not rand
-
-## slide-54  (9.3s)  image_text
-    0.15s  shutter  
-    0.15s  tick  STUDY 2
-    0.22s  whoosh  Pick the likely burglar — out 
-    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
-
-## slide-55  (8.4s)  punch_in
-    0.15s  tick  STUDY 2 · THE REBEL
-    0.22s  whoosh  He *refused*
-
-## slide-56  (8.4s)  viral_podcast
-
-## slide-57  (6.7s)  two_source_compare
-    0.15s  tick  STUDY 2 · RESULTS
-    0.22s  whoosh  A smaller gap this time
-    0.32s  card  WENT ALONGCASE 01Tended to lik
-    0.42s  card  OUTSIDE OBSERVERSCASE 02Rated 
-    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
-
-## slide-58  (6.7s)  viral_podcast
-
-## slide-59  (9.3s)  kinetic_text
-    0.15s  tick  STUDY 3
-    0.22s  whoosh  They expected the rebel to loo
-    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
-    0.98s  whoosh-subtle  line
-
-## slide-60  (7.6s)  image_text
-    0.15s  shutter  
-    0.15s  tick  STUDY 4
-    0.22s  whoosh  Writing about a personal value
-    0.62s  whoosh-subtle  Monin, Sawyer & Marquez (2008)
-
-## slide-61  (7.2s)  bullet_list
-    0.15s  tick  TWO LIMITS
-    0.22s  whoosh  Treat this with care
-    0.32s  card  01Morally charged tasks — not 
-
-## slide-62  (8.9s)  fact_check
-    0.15s  tick  REPLICATION · STUDY 4
-    0.22s  whoosh  Writing about a personal value
-    0.32s  card  THE CLAIMWriting about a perso
-    0.50s  tick  THE EVIDENCE
-    0.56s  card  THE EVIDENCEA later online rep
-    0.62s  whoosh-subtle  Holubar (2015) OSF a4fmg · Mon
-    0.74s  stamp  نیمه‌درست
-
-## slide-63  (9.3s)  two_source_compare
-    0.15s  tick  WHY IT'S DISPUTED
-    0.22s  whoosh  Treat that finding with cautio
-    0.32s  card  ORIGINAL · 2008CASE 01Lab expe
-    0.42s  card  REPLICATION · 2015CASE 02Onlin
-    0.62s  whoosh-subtle  Holubar (2015) · Monin (2015) 
-    0.76s  whoosh-subtle  So treat that finding with cau
-
-## slide-64  (8.4s)  chapter_card
-    0.15s  tick  FORCE 03
-    0.22s  whoosh  Standing Alone
-    0.36s  swish  draw
-
-## slide-65  (8.4s)  viral_podcast
-
-## slide-66  (9.3s)  lower_third
-    0.38s  ding  CLASSIC · 1955
-    0.38s  card  Solomon AschLine tests, early 
-    0.50s  whoosh-subtle  line
-    0.62s  whoosh-subtle  Illustration (AI-generated, no
-
-## slide-67  (4.2s)  viral_podcast
-
-## slide-68  (7.2s)  big_number
-    0.15s  shutter  
-    0.15s  tick  ORDINARY CONDITIONS
-    0.30s  count-start  1
-    0.47s  whoosh  wrong answers — the task was o
-    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
-    1.19s  count-end  1
-
-## slide-69  (8.9s)  viral_podcast
-
-## slide-70  (5.0s)  big_number
-    0.15s  tick  UNDER GROUP PRESSURE
-    0.30s  count-start  36.8
-    0.47s  whoosh  of those test answers turned w
-    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
-    1.19s  count-end  36.8
-
-## slide-71  (6.7s)  mistake_vs_correct
-    0.15s  tick  READ THE NUMBER RIGHT
-    0.22s  whoosh  36.8% of answers — not people
-    0.32s  card  ✕Not this"36.8% of people conf
-    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
-    0.66s  card  ✓This36.8% of the test answers
-    0.87s  whoosh-subtle  strike
-    0.94s  strike  "36.8% of people conformed"
-
-## slide-72  (10.0s)  percentage_ring
-    0.15s  tick  ASCH (1955) · PEOPLE
-    0.22s  whoosh  How many people ever went alon
-    0.42s  card  
-    0.52s  card  
-    0.55s  swish  meter-arc
-    0.55s  count-start  25
-    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
-    0.62s  whoosh-subtle  Approximate shares of particip
-    0.83s  swish  meter-arc
-    0.83s  count-start  75
-    1.70s  count-end  25
-    1.98s  count-end  75
-    2.33s  whoosh-subtle  Approximate shares of particip
-    2.43s  whoosh-subtle  منبع: Asch (1955), Scientific 
-
-## slide-73  (8.0s)  big_number
-    0.15s  shutter  
-    0.15s  tick  ONE WRONG OPPONENT
-    0.30s  count-start  3.6
-    0.47s  whoosh  errors with one wrong voice
-    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
-    1.19s  count-end  3.6
-
-## slide-74  (6.7s)  stat_bars
-    0.15s  tick  ASCH (1955)
-    0.22s  whoosh  Errors by size of the wrong ma
-    0.32s  card  011 opponent
-    0.42s  card  022 opponents
-    0.52s  card  033 opponents
-    0.62s  count-start  3.6
-    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
-    0.72s  count-start  13.6
-    0.76s  whoosh-subtle  share of answers that were wro
-    0.82s  count-start  31.8
-    1.20s  count-end  3.6
-    1.30s  count-end  13.6
-    1.40s  count-end  31.8
-
-## slide-75  (4.6s)  kinetic_text
-    0.15s  tick  THE PLATEAU
-    0.22s  whoosh  After three voices, bigger maj
-    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
-    0.98s  whoosh-subtle  line
-
-## slide-76  (8.4s)  viral_podcast
-
-## slide-77  (9.3s)  big_number
-    0.15s  shutter  
-    0.15s  tick  THREE AGREE · YOU'RE THE FOURT
-    0.30s  count-start  3
-    0.47s  whoosh  people can start to feel like 
-    1.19s  count-end  3
-
-## slide-78  (8.9s)  punch_in
-    0.15s  tick  THE ALLY EFFECT
-    0.22s  whoosh  *ONE* TRUTHFUL PARTNER
-    0.62s  whoosh-subtle  Asch (1955), Scientific Americ
-
-## slide-79  (10.1s)  quote_card
-    0.15s  tick  IN OUR VIEW
-    0.28s  whoosh  Even one person breaking a una
-    0.29s  shutter  
-    0.32s  card  “Even one person breaking a un
-
-## slide-80  (7.2s)  viral_podcast
-
-## slide-81  (11.0s)  split_compare
-    0.15s  tick  CHECK YOURSELF
-    0.22s  whoosh  Two ways it goes wrong
-    0.32s  card  01Silence from fearBending to 
-    0.42s  card  02A sharp refusalTrying to mak
-    0.50s  ding  VS
-
-## slide-82  (6.7s)  three_cards
-    0.22s  whoosh  Tell them apart
-    0.32s  card  01FearHiding · going along
-    0.42s  card  02A limitA clear personal boun
-    0.52s  card  03A principleActing on values
-
-## slide-83  (6.3s)  chapter_card
-    0.15s  tick  PART 05
-    0.22s  whoosh  Saying "No" Calmly
-    0.36s  swish  draw
-
-## slide-84  (10.1s)  bullet_list
-    0.15s  tick  NOT TESTED IN THE STUDIES
-    0.22s  whoosh  Three ideas to try
-    0.31s  shutter  
-    0.32s  card  01Pair a limit with a warm phr
-    0.42s  card  02State your limit, not their 
-    0.52s  card  03Let the pause settle calmly
-
-## slide-85  (10.1s)  kinetic_text
-    0.15s  tick  IDEA 1 · UNTESTED
-    0.22s  whoosh  Pair a limit with a warm phras
-    0.87s  whoosh-subtle  line
-
-## slide-86  (10.6s)  kinetic_text
-    0.15s  tick  WARM LINES TO TRY
-    0.22s  whoosh  "I'm good, thanks — you all go
-    0.93s  whoosh-subtle  line
-
-## slide-87  (9.7s)  mistake_vs_correct
-    0.15s  tick  IDEA 2 · UNTESTED
-    0.22s  whoosh  State your limit, not their fl
-    0.32s  card  ✕Their flaw"I don't waste time
-    0.66s  card  ✓Your limit"I'm taking a break
-    0.87s  whoosh-subtle  strike
-    0.94s  strike  "I don't waste time online."
-
-## slide-88  (5.9s)  viral_podcast
-
-## slide-89  (8.9s)  image_text
-    0.15s  shutter  
-    0.15s  tick  CONTEXT MATTERS
-    0.22s  whoosh  Stakes and culture
-
-## slide-90  (5.9s)  viral_podcast
-
-## slide-91  (10.6s)  kinetic_text
-    0.15s  tick  IDEA 3 · UNTESTED
-    0.22s  whoosh  The pause just means the scrip
-    0.87s  whoosh-subtle  line
-
-## slide-92  (9.3s)  quote_card
-    0.15s  tick  THE GOAL
-    0.28s  whoosh  Make your limit clear — withou
-    0.29s  shutter  
-    0.32s  card  “Make your limit clear — witho
-
-## slide-93  (8.4s)  kinetic_text
-    0.15s  tick  BACK AT THE TABLE
-    0.22s  whoosh  "I'm good, thanks — no coffee 
-    0.93s  whoosh-subtle  line
-
-## slide-94  (8.4s)  viral_podcast
-
-## slide-95  (7.6s)  viral_podcast
-
-## slide-96  (8.0s)  viral_podcast
-
-## slide-97  (5.9s)  title_card
-    0.15s  tick  NEXT ON ENGLISH CONVEY
-    0.22s  whoosh  AI Confidence vs. Independent 
-
-## slide-98  (11.3s)  podcast_question
-    0.15s  tick  COMMENT BELOW
-    0.15s  tick  English Convey
-    0.22s  whoosh  When did you last say "yes" ju
-    0.32s  card  COMMENT BELOWEnglish ConveyWhe
+# Reel sound cues — absolute seconds on the reel timeline (beat-local time in brackets).
+# Negative beat-local times start before the cut (risers lead into chapter titles).
+
+   0.00s  beat 01 [+0.00s]  ambience-cafe    cine:café murmur bed — one continuous room under beats 1–5
+   2.65s  beat 01 [+2.65s]  glass-clink      cine:glass clink as the table is revealed
+   3.90s  beat 02 [+0.65s]  phone-tap        cine:phone camera tap + record beep
+  14.15s  beat 04 [+3.05s]  ambience-duck    cine:café bed ducks as she speaks
+  15.40s  beat 05 [+0.25s]  low-tone         cine:low tonal shift under the refusal
+  17.40s  beat 05 [+2.25s]  near-silence     cine:near silence on 'No anger'
+  21.60s  beat 06 [+0.60s]  ambience-return  cine:café bed creeps back, thinner
+  27.85s  beat 07 [+0.00s]  whoosh           cine:zoom
+  31.90s  beat 08 [+0.00s]  swish            cine:mask
+  34.12s  beat 08 [+2.22s]  boom             cine:impact on key word
+  39.95s  beat 09 [+0.00s]  whoosh-whip      cine:whip
+  43.60s  beat 10 [+0.00s]  whoosh-silk      cine:leak
+  43.92s  beat 10 [+0.32s]  card             01Fear in your head
+  44.02s  beat 10 [+0.42s]  card             02Silent judgment
+  44.12s  beat 10 [+0.52s]  card             03Group pressure
+  48.25s  beat 11 [-1.40s]  riser-cinematic  cine:chapter riser (starts in previous beat)
+  50.17s  beat 11 [+0.52s]  boom             cine:chapter hit
+  50.57s  beat 11 [+0.92s]  boom             cine:impact on key word
+  57.30s  beat 12 [+0.00s]  swish            cine:mask
+  57.68s  beat 12 [+0.38s]  ding             STUDY · 2008
+  57.68s  beat 12 [+0.38s]  card             Flynn & Lake (2008)Columbia st
+  65.35s  beat 13 [+0.00s]  glitch-zap       cine:glitch
+  69.10s  beat 13 [+3.75s]  pop              number lands
+  73.45s  beat 14 [+2.85s]  swoosh-reverse   7.2 collapses
+  74.40s  beat 14 [+3.80s]  boom             2.3 forms (low)
+  78.20s  beat 15 [+2.35s]  ding             ratio
+  81.10s  beat 16 [+0.00s]  swish            cine:mask
+  86.35s  beat 17 [+0.00s]  whoosh           cine:zoom
+  91.20s  beat 18 [+0.00s]  whoosh-whip      cine:whip
+  95.25s  beat 19 [+0.00s]  swish            cine:mask
+  95.57s  beat 19 [+0.32s]  card             01The person askingFlynn & Lak
+  95.67s  beat 19 [+0.42s]  card             02The person saying noGivi & K
+  95.75s  beat 19 [+0.50s]  ding             VS
+ 102.50s  beat 20 [+0.00s]  whoosh-silk      cine:leak
+ 102.88s  beat 20 [+0.38s]  ding             STUDY · 2024
+ 102.88s  beat 20 [+0.38s]  card             Givi & Kirk (2024)"Saying no" 
+ 105.50s  beat 21 [+0.00s]  whoosh-whip      cine:whip
+ 105.55s  beat 21 [+0.05s]  paper-slide      sheet in
+ 108.25s  beat 21 [+2.75s]  stamp-thud       caveat pinned
+ 108.55s  beat 21 [+3.05s]  swish            highlighter
+ 112.75s  beat 22 [+0.00s]  swish            cine:mask
+ 115.75s  beat 23 [+0.00s]  whoosh           cine:zoom
+ 115.90s  beat 23 [+0.15s]  shutter          
+ 116.05s  beat 23 [+0.30s]  count-start      2000
+ 116.94s  beat 23 [+1.19s]  count-end        2000
+ 120.60s  beat 24 [+0.00s]  whoosh-whip      cine:whip
+ 120.92s  beat 24 [+0.32s]  card             01One partner wrote a real inv
+ 121.02s  beat 24 [+0.42s]  card             02The other was told to declin
+ 121.12s  beat 24 [+0.52s]  card             03Both reported their reaction
+ 131.05s  beat 25 [+0.00s]  typewriter-key   typing…
+ 131.05s  beat 25 [+0.00s]  swish            cine:mask
+ 131.60s  beat 25 [+0.55s]  pop              message
+ 133.40s  beat 25 [+2.35s]  bubble           message
+ 135.45s  beat 25 [+4.40s]  typewriter-key   typing…
+ 136.20s  beat 25 [+5.15s]  pop              message
+ 137.50s  beat 26 [+0.00s]  whoosh           cine:zoom
+ 149.60s  beat 28 [+0.00s]  swish            cine:mask
+ 149.92s  beat 28 [+0.32s]  card             01You expectThey focus on the 
+ 150.02s  beat 28 [+0.42s]  card             02Inviters reportThey think ab
+ 150.10s  beat 28 [+0.50s]  ding             VS
+ 154.85s  beat 29 [+0.00s]  whoosh-silk      cine:leak
+ 155.16s  beat 29 [+0.31s]  shutter          
+ 155.17s  beat 29 [+0.32s]  card             01Mostly everyday, low-stakes 
+ 155.27s  beat 29 [+0.42s]  card             02Many scenario studies + one 
+ 163.70s  beat 30 [+0.00s]  whoosh-whip      cine:whip
+ 164.02s  beat 30 [+0.32s]  card             01No long-term relationship tr
+ 164.12s  beat 30 [+0.42s]  card             02Big life events or other cul
+ 170.95s  beat 31 [+0.00s]  swish            cine:mask
+ 177.00s  beat 32 [+0.00s]  whoosh           cine:zoom
+ 178.85s  beat 33 [-1.40s]  riser-cinematic  cine:chapter riser (starts in previous beat)
+ 180.77s  beat 33 [+0.52s]  boom             cine:chapter hit
+ 181.33s  beat 33 [+1.08s]  boom             cine:impact on key word
+ 182.10s  beat 34 [-1.40s]  riser-cinematic  cine:chapter riser (starts in previous beat)
+ 184.02s  beat 34 [+0.52s]  boom             cine:chapter hit
+ 195.20s  beat 36 [+0.00s]  swoosh-reverse   cine:carry
+ 195.52s  beat 36 [+0.32s]  card             01VanillaYour personal taste
+ 195.62s  beat 36 [+0.42s]  card             02ChocolateNo verdict on their
+ 195.70s  beat 36 [+0.50s]  ding             VS
+ 199.25s  beat 37 [+0.00s]  whoosh           cine:zoom
+ 206.10s  beat 38 [+0.00s]  swish            cine:mask
+ 210.55s  beat 39 [+0.00s]  whoosh-whip      cine:whip
+ 219.40s  beat 40 [+0.00s]  typewriter-key   typing…
+ 219.40s  beat 40 [+0.00s]  whoosh           cine:zoom
+ 219.95s  beat 40 [+0.55s]  pop              message
+ 220.25s  beat 40 [+0.85s]  typewriter-key   typing…
+ 221.00s  beat 40 [+1.60s]  pop              message
+ 221.30s  beat 40 [+1.90s]  typewriter-key   typing…
+ 222.05s  beat 40 [+2.65s]  pop              message
+ 224.55s  beat 40 [+5.15s]  bubble           message
+ 226.40s  beat 41 [+0.55s]  typewriter-key   typing…
+ 227.00s  beat 41 [+1.15s]  pop              message
+ 231.65s  beat 42 [+2.15s]  typewriter-key   typing…
+ 233.05s  beat 42 [+3.55s]  pop              message
+ 234.75s  beat 43 [+0.00s]  whoosh-whip      cine:whip
+ 235.13s  beat 43 [+0.38s]  ding             A LENS · 1959
+ 235.13s  beat 43 [+0.38s]  card             Erving GoffmanThe Presentation
+ 242.80s  beat 44 [+0.00s]  swish            cine:mask
+ 245.80s  beat 45 [+0.00s]  whoosh           cine:zoom
+ 251.05s  beat 46 [+0.00s]  swoosh-reverse   cine:carry
+ 251.37s  beat 46 [+0.32s]  card             01Front stageBefore an audienc
+ 251.47s  beat 46 [+0.42s]  card             02Back stageAway from the audi
+ 251.55s  beat 46 [+0.50s]  ding             VS
+ 256.30s  beat 47 [+0.00s]  swish            cine:mask
+ 261.15s  beat 48 [+0.00s]  whoosh-whip      cine:whip
+ 261.61s  beat 48 [+0.46s]  ding             «
+ 262.35s  beat 48 [+1.20s]  whoosh-subtle    line
+ 262.50s  beat 48 [+1.35s]  whoosh-subtle    Erving Goffman (1959)the share
+ 266.40s  beat 49 [+0.00s]  whoosh           cine:zoom
+ 271.25s  beat 50 [+0.00s]  swish            cine:mask
+ 275.30s  beat 51 [+0.00s]  whoosh-whip      cine:whip
+ 275.68s  beat 51 [+0.38s]  ding             "MORAL REBELS" · 2008
+ 275.68s  beat 51 [+0.38s]  card             Monin, Sawyer & Marquez (2008)
+ 283.35s  beat 52 [+0.00s]  whoosh           cine:zoom
+ 288.20s  beat 53 [+0.00s]  whoosh-silk      cine:leak
+ 288.52s  beat 53 [+0.32s]  card             01Went alongDisliked the peer 
+ 288.62s  beat 53 [+0.42s]  card             02Outside observersPreferred t
+ 288.70s  beat 53 [+0.50s]  ding             VS
+ 294.65s  beat 54 [+0.00s]  swish            cine:mask
+ 294.80s  beat 54 [+0.15s]  shutter          
+ 302.70s  beat 55 [+0.00s]  whoosh           cine:zoom
+ 308.45s  beat 55 [+5.75s]  boom             cine:impact on key word
+ 309.95s  beat 56 [+0.00s]  whoosh-whip      cine:whip
+ 317.20s  beat 57 [+0.00s]  swish            cine:mask
+ 317.52s  beat 57 [+0.32s]  card             WENT ALONGCASE 01Tended to lik
+ 317.62s  beat 57 [+0.42s]  card             OUTSIDE OBSERVERSCASE 02Rated 
+ 322.85s  beat 58 [+0.00s]  whoosh           cine:zoom
+ 328.50s  beat 59 [+0.00s]  whoosh-whip      cine:whip
+ 336.55s  beat 60 [+0.00s]  whoosh-silk      cine:leak
+ 336.70s  beat 60 [+0.15s]  shutter          
+ 343.00s  beat 61 [+0.00s]  swish            cine:mask
+ 343.32s  beat 61 [+0.32s]  card             01Morally charged tasks — not 
+ 349.05s  beat 62 [+0.00s]  whoosh           cine:zoom
+ 349.10s  beat 62 [+0.05s]  paper-slide      original
+ 350.20s  beat 62 [+1.15s]  paper-slide      replication
+ 352.20s  beat 62 [+3.15s]  stamp-thud       disputed
+ 353.40s  beat 62 [+4.35s]  stamp-thud       not repeated
+ 360.65s  beat 63 [+3.95s]  pop              difference
+ 361.85s  beat 63 [+5.15s]  pop              difference
+ 363.35s  beat 64 [-1.40s]  riser-cinematic  cine:chapter riser (starts in previous beat)
+ 365.27s  beat 64 [+0.52s]  boom             cine:chapter hit
+ 365.67s  beat 64 [+0.92s]  boom             cine:impact on key word
+ 372.00s  beat 65 [+0.00s]  swoosh-reverse   cine:carry
+ 379.25s  beat 66 [+0.00s]  swish            cine:mask
+ 379.63s  beat 66 [+0.38s]  ding             CLASSIC · 1955
+ 379.63s  beat 66 [+0.38s]  card             Solomon AschLine tests, early 
+ 387.30s  beat 67 [+0.00s]  whoosh-whip      cine:whip
+ 388.25s  beat 67 [+0.95s]  countdown-beep   3
+ 388.85s  beat 67 [+1.55s]  countdown-beep   2
+ 389.45s  beat 67 [+2.15s]  countdown-beep   1
+ 390.05s  beat 67 [+2.75s]  ding             C
+ 396.60s  beat 69 [+0.00s]  whoosh           cine:zoom
+ 401.35s  beat 69 [+4.75s]  click-mech       answer A
+ 401.63s  beat 69 [+5.03s]  click-mech       answer A
+ 401.91s  beat 69 [+5.31s]  click-mech       answer A
+ 402.19s  beat 69 [+5.59s]  click-mech       answer A
+ 402.47s  beat 69 [+5.87s]  click-mech       answer A
+ 402.75s  beat 69 [+6.15s]  click-mech       answer A
+ 404.25s  beat 70 [+0.00s]  whoosh-silk      cine:leak
+ 413.95s  beat 72 [+0.00s]  whoosh           cine:zoom
+ 428.80s  beat 73 [+6.60s]  pop              bar 1 opponent
+ 432.05s  beat 74 [+3.00s]  pop              bar 2 opponents
+ 434.45s  beat 74 [+5.40s]  boom             bar 3 opponents
+ 434.70s  beat 75 [+0.00s]  swish            cine:mask
+ 438.35s  beat 76 [+0.00s]  whoosh           cine:zoom
+ 445.75s  beat 77 [+0.15s]  shutter          
+ 445.90s  beat 77 [+0.30s]  count-start      3
+ 446.79s  beat 77 [+1.19s]  count-end        3
+ 453.65s  beat 78 [+0.00s]  swish            cine:mask
+ 455.47s  beat 78 [+1.82s]  boom             cine:impact on key word
+ 461.30s  beat 79 [+0.00s]  swoosh-reverse   cine:carry
+ 470.15s  beat 80 [+0.00s]  whoosh           cine:zoom
+ 476.20s  beat 81 [+0.00s]  swish            cine:mask
+ 476.52s  beat 81 [+0.32s]  card             01Silence from fearBending to 
+ 476.62s  beat 81 [+0.42s]  card             02A sharp refusalTrying to mak
+ 476.70s  beat 81 [+0.50s]  ding             VS
+ 485.85s  beat 82 [+0.00s]  whoosh-whip      cine:whip
+ 486.17s  beat 82 [+0.32s]  card             01FearHiding · going along
+ 486.27s  beat 82 [+0.42s]  card             02A limitA clear personal boun
+ 486.37s  beat 82 [+0.52s]  card             03A principleActing on values
+ 490.10s  beat 83 [-1.40s]  riser-cinematic  cine:chapter riser (starts in previous beat)
+ 492.02s  beat 83 [+0.52s]  boom             cine:chapter hit
+ 493.82s  beat 83 [+2.32s]  boom             cine:impact on key word
+ 496.75s  beat 84 [+0.00s]  swish            cine:mask
+ 497.06s  beat 84 [+0.31s]  shutter          
+ 497.07s  beat 84 [+0.32s]  card             01Pair a limit with a warm phr
+ 497.17s  beat 84 [+0.42s]  card             02State your limit, not their 
+ 497.27s  beat 84 [+0.52s]  card             03Let the pause settle calmly
+ 505.60s  beat 85 [+0.00s]  whoosh-whip      cine:whip
+ 514.45s  beat 86 [+0.00s]  typewriter-key   typing…
+ 514.45s  beat 86 [+0.00s]  whoosh-silk      cine:leak
+ 515.00s  beat 86 [+0.55s]  pop              message
+ 515.30s  beat 86 [+0.85s]  typewriter-key   typing…
+ 516.05s  beat 86 [+1.60s]  pop              message
+ 518.00s  beat 86 [+3.55s]  bubble           message
+ 520.05s  beat 86 [+5.60s]  typewriter-key   typing…
+ 520.80s  beat 86 [+6.35s]  pop              message
+ 523.70s  beat 87 [+0.00s]  typewriter-key   typing…
+ 523.70s  beat 87 [+0.00s]  whoosh           cine:zoom
+ 524.25s  beat 87 [+0.55s]  pop              message
+ 527.65s  beat 87 [+3.95s]  bubble           message
+ 530.85s  beat 87 [+7.15s]  bubble           message
+ 532.15s  beat 88 [+0.00s]  whoosh-whip      cine:whip
+ 537.00s  beat 89 [+0.00s]  swish            cine:mask
+ 537.15s  beat 89 [+0.15s]  shutter          
+ 544.65s  beat 90 [+0.00s]  whoosh           cine:zoom
+ 549.50s  beat 91 [+0.00s]  whoosh-whip      cine:whip
+ 558.75s  beat 92 [+0.00s]  swish            cine:mask
+ 566.80s  beat 93 [+0.00s]  whoosh-silk      cine:leak
+ 566.80s  beat 93 [+0.00s]  ambience-cafe    cine:the opening café bed returns (callback)
+ 576.30s  beat 94 [+2.25s]  laugh-soft       cine:a soft laugh at the table
+ 581.30s  beat 95 [+0.00s]  ambience-fade    cine:café bed fades with the light
+ 587.75s  beat 96 [+0.00s]  swoosh-reverse   cine:carry
+ 594.60s  beat 97 [+0.00s]  whoosh           cine:zoom
+ 597.15s  beat 97 [+2.55s]  boom             cine:impact on key word
+ 599.45s  beat 98 [+0.00s]  swish            cine:mask
+ 599.45s  beat 98 [+0.00s]  ambience-cafe    cine:low café bed under the CTA
