@@ -23,6 +23,13 @@ Record (needs DariushKhosrowan/ai-video-editor; run from its `khordegir-studio/`
    `--cues-only` writes just the cue sheet + edit list for all 98 beats.
 5. `python3 -m khordegir build $SLIDES` — renders `slide-NN.mp4` (into out/; do not commit them) + `steps.json` +
    `prompter.html`. Each clip opens with the real transition out of the previous beat, so clips cut together seamlessly.
-6. Live: OBS browser source = the studio's live stage; stepping with PageDown cross-transitions (no hard swap).
-   Record **voice only** (presenter hidden) while reading `prompter.html`.
+6. Live (`khordegir live` — stage + teleprompter, synced by one key):
+   1. Start: `python3 -m khordegir live $SLIDES` — prints the Stage URL, the Prompter URL and the Prompter LAN URL
+      (e.g. `http://192.168.x.x:8765/prompter`) for a phone/tablet on the same Wi-Fi.
+   2. OBS: add a **Browser Source** with the Stage URL (`http://127.0.0.1:8765/stage`), size **1920×1080**.
+      The stage shows visuals only — no script text.
+   3. Open the Prompter URL on a second screen or your phone (M = mirror for a beam-splitter glass).
+   4. Press **Right** (or Space / PageDown) in either window to advance stage and prompter together;
+      Left = back, B = blank, Home/End = first/last beat. Every step plays the real cross-transition (no hard swap).
+   5. Record in OBS — **voice only** (presenter hidden) while you read the prompter.
 7. Edit: lay the clips (or the reel) on the voice track and add the cues from `sound_cues.txt`.
