@@ -40,13 +40,18 @@ Record (needs DariushKhosrowan/ai-video-editor; run from its `khordegir-studio/`
    `--cues-only` writes just the cue sheet + edit list for all 98 beats.
 5. `python3 -m khordegir build $SLIDES` — renders `slide-NN.mp4` (into out/; do not commit them) + `steps.json` +
    `prompter.html`. Each clip opens with the real transition out of the previous beat, so clips cut together seamlessly.
-6. Live (`khordegir live` — stage + teleprompter, synced by one key):
-   1. Start: `python3 -m khordegir live $SLIDES` — prints the Stage URL, the Prompter URL and the Prompter LAN URL
-      (e.g. `http://192.168.x.x:8765/prompter`) for a phone/tablet on the same Wi-Fi.
-   2. OBS: add a **Browser Source** with the Stage URL (`http://127.0.0.1:8765/stage`), size **1920×1080**.
-      The stage shows visuals only — no script text.
-   3. Open the Prompter URL on a second screen or your phone (M = mirror for a beam-splitter glass).
-   4. Press **Right** (or Space / PageDown) in either window to advance stage and prompter together;
-      Left = back, B = blank, Home/End = first/last beat. Every step plays the real cross-transition (no hard swap).
-   5. Record in OBS — **voice only** (presenter hidden) while you read the prompter.
+6. Record in the studio — no OBS (`khordegir live` → `/studio`, stage + teleprompter + recorder in one window):
+   1. Start: `python3 -m khordegir live $SLIDES` and open **http://127.0.0.1:8765/studio** in Chrome or Edge.
+      Main view = the stage + your prompter + **Record** and **Next**; everything else is in the menus
+      (File · Create · Edit · Record · Export · View · Help) and Preferences (Ctrl+,).
+   2. **Edit → Lint deck** (0 errors). **Record → Devices…**: microphone, optional webcam picture-in-picture,
+      countdown, recording folder. **Record → Test microphone** — speak, the meter should reach the yellow.
+   3. Press **R** → share **this tab** → 3-2-1 → recording the stage at 1920×1080 + your voice.
+      **→ / Space / PageDown** (or a clicker) = next beat, **←** = back, **K** = pause, **B** = blank,
+      **12 Enter** = beat 12, **F** = stage only (sharpest capture; read from your phone: View → Prompter on your phone).
+   4. **R** stops. The take is saved while you record in `$SLIDES/recordings/take-YYYYMMDD-HHMMSS.webm` (do not commit it)
+      with `….beats.json` (when each beat appeared).
+   5. **Export → Finish last take → MP4**, or `python3 -m khordegir finish $SLIDES/recordings/take-….webm`;
+      add `--rerender` to re-render the slides pixel-perfect on your beat timings under your recorded voice.
+   OBS still works: the stage URL `http://127.0.0.1:8765/stage` is a 1920×1080 Browser Source and `/prompter` the teleprompter.
 7. Edit: lay the clips (or the reel) on the voice track and add the cues from `sound_cues.txt`.
