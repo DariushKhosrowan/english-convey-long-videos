@@ -1,4 +1,7 @@
-"""English Convey · Video #1 — build the recording deck (video.yaml) from script-final.md.
+"""LEGACY (v1–v4). Since style viral-v1 (2026-12-08) slides/video.yaml is the source of truth and is edited directly;
+running this script would overwrite it with the old v4 deck.
+
+English Convey · Video #1 — build the recording deck (video.yaml) from script-final.md.
 
 v2 (2026-12-07): viral-podcast pacing — one visual change every ~4–10 s of narration (≈1 beat per 1–3 script
 sentences), many photos, presenter hidden ("hide me": no camera box; full-frame visuals, voice still recorded).
