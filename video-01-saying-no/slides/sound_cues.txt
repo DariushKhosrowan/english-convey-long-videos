@@ -4,22 +4,28 @@
    0.00s  beat 01 [+0.00s]  ambience-cafe    cine:café murmur bed — one continuous room under beats 1–5
    2.65s  beat 01 [+2.65s]  glass-clink      cine:glass clink as the table is revealed
    3.90s  beat 02 [+0.65s]  phone-tap        cine:phone camera tap + record beep
+   8.35s  beat 03 [+0.25s]  boom             cine:word slam: three
   14.15s  beat 04 [+3.05s]  ambience-duck    cine:café bed ducks as she speaks
   15.40s  beat 05 [+0.25s]  low-tone         cine:low tonal shift under the refusal
+  15.80s  beat 05 [+0.65s]  boom             cine:word slam: explanation
+  16.60s  beat 05 [+1.45s]  boom             cine:word slam: apology
   17.40s  beat 05 [+2.25s]  near-silence     cine:near silence on 'No anger'
+  17.40s  beat 05 [+2.25s]  boom             cine:word slam: anger
   21.60s  beat 06 [+0.60s]  ambience-return  cine:café bed creeps back, thinner
   27.85s  beat 07 [+0.00s]  whoosh           cine:zoom
-  31.90s  beat 08 [+0.00s]  swish            cine:mask
-  34.12s  beat 08 [+2.22s]  boom             cine:impact on key word
-  39.95s  beat 09 [+0.00s]  whoosh-whip      cine:whip
-  43.60s  beat 10 [+0.00s]  whoosh-silk      cine:leak
-  43.92s  beat 10 [+0.32s]  card             01Fear in your head
-  44.02s  beat 10 [+0.42s]  card             02Silent judgment
-  44.12s  beat 10 [+0.52s]  card             03Group pressure
+  31.90s  beat 08 [+0.00s]  whoosh-whip      cine:whip
+  33.97s  beat 08 [+2.07s]  boom             cine:impact on key word
+  39.95s  beat 09 [+0.00s]  whoosh-silk      cine:leak
+  42.95s  beat 09 [+3.00s]  boom             cine:word slam: tighten
+  43.60s  beat 10 [+0.00s]  swish            cine:mask
+  47.27s  beat 10 [+3.67s]  whoosh-whip      montage cut
+  47.69s  beat 10 [+4.09s]  pop              panel lands
   48.25s  beat 11 [-1.40s]  riser-cinematic  cine:chapter riser (starts in previous beat)
+  48.47s  beat 10 [+4.87s]  whoosh-whip      montage cut
+  48.89s  beat 10 [+5.29s]  pop              panel lands
   50.17s  beat 11 [+0.52s]  boom             cine:chapter hit
   50.57s  beat 11 [+0.92s]  boom             cine:impact on key word
-  57.30s  beat 12 [+0.00s]  swish            cine:mask
+  57.30s  beat 12 [+0.00s]  whoosh-whip      cine:whip
   57.68s  beat 12 [+0.38s]  ding             STUDY · 2008
   57.68s  beat 12 [+0.38s]  card             Flynn & Lake (2008)Columbia st
   65.35s  beat 13 [+0.00s]  glitch-zap       cine:glitch
@@ -27,63 +33,70 @@
   73.45s  beat 14 [+2.85s]  swoosh-reverse   7.2 collapses
   74.40s  beat 14 [+3.80s]  boom             2.3 forms (low)
   78.20s  beat 15 [+2.35s]  ding             ratio
+  80.80s  beat 16 [-0.30s]  riser-cinematic  cine:tease tag (short riser into the question)
   81.10s  beat 16 [+0.00s]  swish            cine:mask
-  86.35s  beat 17 [+0.00s]  whoosh           cine:zoom
-  91.20s  beat 18 [+0.00s]  whoosh-whip      cine:whip
-  95.25s  beat 19 [+0.00s]  swish            cine:mask
-  95.57s  beat 19 [+0.32s]  card             01The person askingFlynn & Lak
-  95.67s  beat 19 [+0.42s]  card             02The person saying noGivi & K
-  95.75s  beat 19 [+0.50s]  ding             VS
- 102.50s  beat 20 [+0.00s]  whoosh-silk      cine:leak
+  86.35s  beat 17 [+0.00s]  whoosh-whip      cine:whip
+  89.50s  beat 17 [+3.15s]  boom             cine:word slam: refuse
+  91.20s  beat 18 [+0.00s]  whoosh-silk      cine:leak
+  95.25s  beat 19 [+0.00s]  whoosh           cine:zoom
+  97.72s  beat 19 [+2.47s]  whoosh-whip      montage cut
+  98.14s  beat 19 [+2.89s]  pop              panel lands
+ 102.50s  beat 20 [+0.00s]  swish            cine:mask
  102.88s  beat 20 [+0.38s]  ding             STUDY · 2024
  102.88s  beat 20 [+0.38s]  card             Givi & Kirk (2024)"Saying no" 
  105.50s  beat 21 [+0.00s]  whoosh-whip      cine:whip
  105.55s  beat 21 [+0.05s]  paper-slide      sheet in
  108.25s  beat 21 [+2.75s]  stamp-thud       caveat pinned
  108.55s  beat 21 [+3.05s]  swish            highlighter
- 112.75s  beat 22 [+0.00s]  swish            cine:mask
- 115.75s  beat 23 [+0.00s]  whoosh           cine:zoom
+ 112.75s  beat 22 [+0.00s]  whoosh           cine:zoom
+ 115.75s  beat 23 [+0.00s]  swish            cine:mask
  115.90s  beat 23 [+0.15s]  shutter          
  116.05s  beat 23 [+0.30s]  count-start      2000
  116.94s  beat 23 [+1.19s]  count-end        2000
  120.60s  beat 24 [+0.00s]  whoosh-whip      cine:whip
- 120.92s  beat 24 [+0.32s]  card             01One partner wrote a real inv
- 121.02s  beat 24 [+0.42s]  card             02The other was told to declin
- 121.12s  beat 24 [+0.52s]  card             03Both reported their reaction
+ 125.87s  beat 24 [+5.27s]  whoosh-whip      montage cut
+ 126.29s  beat 24 [+5.69s]  pop              panel lands
+ 128.27s  beat 24 [+7.67s]  whoosh-whip      montage cut
+ 128.69s  beat 24 [+8.09s]  pop              panel lands
  131.05s  beat 25 [+0.00s]  typewriter-key   typing…
- 131.05s  beat 25 [+0.00s]  swish            cine:mask
+ 131.05s  beat 25 [+0.00s]  whoosh-silk      cine:leak
  131.60s  beat 25 [+0.55s]  pop              message
  133.40s  beat 25 [+2.35s]  bubble           message
  135.45s  beat 25 [+4.40s]  typewriter-key   typing…
  136.20s  beat 25 [+5.15s]  pop              message
  137.50s  beat 26 [+0.00s]  whoosh           cine:zoom
- 149.60s  beat 28 [+0.00s]  swish            cine:mask
- 149.92s  beat 28 [+0.32s]  card             01You expectThey focus on the 
- 150.02s  beat 28 [+0.42s]  card             02Inviters reportThey think ab
- 150.10s  beat 28 [+0.50s]  ding             VS
- 154.85s  beat 29 [+0.00s]  whoosh-silk      cine:leak
- 155.16s  beat 29 [+0.31s]  shutter          
- 155.17s  beat 29 [+0.32s]  card             01Mostly everyday, low-stakes 
- 155.27s  beat 29 [+0.42s]  card             02Many scenario studies + one 
+ 138.73s  beat 26 [+1.23s]  boom             cine:word slam: overestimated
+ 141.80s  beat 27 [-0.55s]  riser-cinematic  cine:tease tag (short riser into the question)
+ 149.60s  beat 28 [+0.00s]  whoosh           cine:zoom
+ 150.10s  beat 28 [+0.50s]  pop              imagined reaction
+ 150.42s  beat 28 [+0.82s]  pop              imagined reaction
+ 150.74s  beat 28 [+1.14s]  pop              imagined reaction
+ 151.06s  beat 28 [+1.46s]  pop              imagined reaction
+ 153.15s  beat 28 [+3.55s]  swoosh-reverse   reactions collapse
+ 154.85s  beat 29 [+0.00s]  whoosh-whip      cine:whip
+ 160.12s  beat 29 [+5.27s]  whoosh-whip      montage cut
+ 160.54s  beat 29 [+5.69s]  pop              panel lands
+ 162.92s  beat 29 [+8.07s]  whoosh-whip      montage cut
+ 163.34s  beat 29 [+8.49s]  pop              panel lands
  163.70s  beat 30 [+0.00s]  whoosh-whip      cine:whip
- 164.02s  beat 30 [+0.32s]  card             01No long-term relationship tr
- 164.12s  beat 30 [+0.42s]  card             02Big life events or other cul
+ 166.57s  beat 30 [+2.87s]  whoosh-whip      montage cut
+ 166.99s  beat 30 [+3.29s]  pop              panel lands
  170.95s  beat 31 [+0.00s]  swish            cine:mask
- 177.00s  beat 32 [+0.00s]  whoosh           cine:zoom
+ 177.00s  beat 32 [+0.00s]  whoosh-silk      cine:leak
  178.85s  beat 33 [-1.40s]  riser-cinematic  cine:chapter riser (starts in previous beat)
  180.77s  beat 33 [+0.52s]  boom             cine:chapter hit
  181.33s  beat 33 [+1.08s]  boom             cine:impact on key word
  182.10s  beat 34 [-1.40s]  riser-cinematic  cine:chapter riser (starts in previous beat)
  184.02s  beat 34 [+0.52s]  boom             cine:chapter hit
- 195.20s  beat 36 [+0.00s]  swoosh-reverse   cine:carry
- 195.52s  beat 36 [+0.32s]  card             01VanillaYour personal taste
- 195.62s  beat 36 [+0.42s]  card             02ChocolateNo verdict on their
- 195.70s  beat 36 [+0.50s]  ding             VS
+ 195.20s  beat 36 [+0.00s]  swish            cine:mask
+ 197.27s  beat 36 [+2.07s]  whoosh-whip      montage cut
+ 197.69s  beat 36 [+2.49s]  pop              panel lands
  199.25s  beat 37 [+0.00s]  whoosh           cine:zoom
- 206.10s  beat 38 [+0.00s]  swish            cine:mask
+ 206.10s  beat 38 [+0.00s]  swoosh-reverse   cine:carry
+ 209.06s  beat 38 [+2.96s]  boom             cine:word slam: question
  210.55s  beat 39 [+0.00s]  whoosh-whip      cine:whip
  219.40s  beat 40 [+0.00s]  typewriter-key   typing…
- 219.40s  beat 40 [+0.00s]  whoosh           cine:zoom
+ 219.40s  beat 40 [+0.00s]  swish            cine:mask
  219.95s  beat 40 [+0.55s]  pop              message
  220.25s  beat 40 [+0.85s]  typewriter-key   typing…
  221.00s  beat 40 [+1.60s]  pop              message
@@ -94,126 +107,130 @@
  227.00s  beat 41 [+1.15s]  pop              message
  231.65s  beat 42 [+2.15s]  typewriter-key   typing…
  233.05s  beat 42 [+3.55s]  pop              message
- 234.75s  beat 43 [+0.00s]  whoosh-whip      cine:whip
+ 234.75s  beat 43 [+0.00s]  whoosh           cine:zoom
  235.13s  beat 43 [+0.38s]  ding             A LENS · 1959
  235.13s  beat 43 [+0.38s]  card             Erving GoffmanThe Presentation
- 242.80s  beat 44 [+0.00s]  swish            cine:mask
- 245.80s  beat 45 [+0.00s]  whoosh           cine:zoom
- 251.05s  beat 46 [+0.00s]  swoosh-reverse   cine:carry
- 251.37s  beat 46 [+0.32s]  card             01Front stageBefore an audienc
- 251.47s  beat 46 [+0.42s]  card             02Back stageAway from the audi
- 251.55s  beat 46 [+0.50s]  ding             VS
- 256.30s  beat 47 [+0.00s]  swish            cine:mask
+ 242.80s  beat 44 [+0.00s]  whoosh-whip      cine:whip
+ 245.15s  beat 44 [+2.35s]  boom             cine:word slam: theater
+ 251.05s  beat 46 [+0.00s]  swish            cine:mask
+ 253.52s  beat 46 [+2.47s]  whoosh-whip      montage cut
+ 253.94s  beat 46 [+2.89s]  pop              panel lands
+ 256.30s  beat 47 [+0.00s]  whoosh-silk      cine:leak
  261.15s  beat 48 [+0.00s]  whoosh-whip      cine:whip
  261.61s  beat 48 [+0.46s]  ding             «
  262.35s  beat 48 [+1.20s]  whoosh-subtle    line
  262.50s  beat 48 [+1.35s]  whoosh-subtle    Erving Goffman (1959)the share
- 266.40s  beat 49 [+0.00s]  whoosh           cine:zoom
- 271.25s  beat 50 [+0.00s]  swish            cine:mask
+ 266.40s  beat 49 [+0.00s]  swish            cine:mask
+ 268.50s  beat 49 [+2.10s]  boom             cine:word slam: off-script
+ 271.25s  beat 50 [+0.00s]  whoosh           cine:zoom
  275.30s  beat 51 [+0.00s]  whoosh-whip      cine:whip
  275.68s  beat 51 [+0.38s]  ding             "MORAL REBELS" · 2008
  275.68s  beat 51 [+0.38s]  card             Monin, Sawyer & Marquez (2008)
- 283.35s  beat 52 [+0.00s]  whoosh           cine:zoom
- 288.20s  beat 53 [+0.00s]  whoosh-silk      cine:leak
- 288.52s  beat 53 [+0.32s]  card             01Went alongDisliked the peer 
- 288.62s  beat 53 [+0.42s]  card             02Outside observersPreferred t
- 288.70s  beat 53 [+0.50s]  ding             VS
- 294.65s  beat 54 [+0.00s]  swish            cine:mask
- 294.80s  beat 54 [+0.15s]  shutter          
- 302.70s  beat 55 [+0.00s]  whoosh           cine:zoom
- 308.45s  beat 55 [+5.75s]  boom             cine:impact on key word
- 309.95s  beat 56 [+0.00s]  whoosh-whip      cine:whip
+ 283.35s  beat 52 [+0.00s]  swish            cine:mask
+ 288.20s  beat 53 [+0.00s]  whoosh           cine:zoom
+ 292.27s  beat 53 [+4.07s]  whoosh-whip      montage cut
+ 292.69s  beat 53 [+4.49s]  pop              panel lands
+ 294.65s  beat 54 [+0.00s]  whoosh-silk      cine:leak
+ 300.72s  beat 54 [+6.07s]  whoosh-whip      montage cut
+ 301.14s  beat 54 [+6.49s]  pop              panel lands
+ 302.70s  beat 55 [+0.00s]  whoosh-whip      cine:whip
+ 308.37s  beat 55 [+5.67s]  boom             cine:impact on key word
+ 309.95s  beat 56 [+0.00s]  whoosh           cine:zoom
  317.20s  beat 57 [+0.00s]  swish            cine:mask
- 317.52s  beat 57 [+0.32s]  card             WENT ALONGCASE 01Tended to lik
- 317.62s  beat 57 [+0.42s]  card             OUTSIDE OBSERVERSCASE 02Rated 
- 322.85s  beat 58 [+0.00s]  whoosh           cine:zoom
- 328.50s  beat 59 [+0.00s]  whoosh-whip      cine:whip
- 336.55s  beat 60 [+0.00s]  whoosh-silk      cine:leak
- 336.70s  beat 60 [+0.15s]  shutter          
- 343.00s  beat 61 [+0.00s]  swish            cine:mask
- 343.32s  beat 61 [+0.32s]  card             01Morally charged tasks — not 
+ 319.67s  beat 57 [+2.47s]  whoosh-whip      montage cut
+ 320.09s  beat 57 [+2.89s]  pop              panel lands
+ 322.40s  beat 58 [-0.45s]  riser-cinematic  cine:tease tag (short riser into the question)
+ 322.85s  beat 58 [+0.00s]  whoosh-whip      cine:whip
+ 328.50s  beat 59 [+0.00s]  whoosh           cine:zoom
+ 336.55s  beat 60 [+0.00s]  swish            cine:mask
+ 343.00s  beat 61 [+0.00s]  whoosh-whip      cine:whip
  349.05s  beat 62 [+0.00s]  whoosh           cine:zoom
  349.10s  beat 62 [+0.05s]  paper-slide      original
  350.20s  beat 62 [+1.15s]  paper-slide      replication
  352.20s  beat 62 [+3.15s]  stamp-thud       disputed
  353.40s  beat 62 [+4.35s]  stamp-thud       not repeated
+ 354.28s  beat 62 [+5.23s]  riser-cinematic  cine:tease tag (short riser into the question)
  360.65s  beat 63 [+3.95s]  pop              difference
  361.85s  beat 63 [+5.15s]  pop              difference
  363.35s  beat 64 [-1.40s]  riser-cinematic  cine:chapter riser (starts in previous beat)
  365.27s  beat 64 [+0.52s]  boom             cine:chapter hit
  365.67s  beat 64 [+0.92s]  boom             cine:impact on key word
  372.00s  beat 65 [+0.00s]  swoosh-reverse   cine:carry
- 379.25s  beat 66 [+0.00s]  swish            cine:mask
+ 379.25s  beat 66 [+0.00s]  whoosh           cine:zoom
  379.63s  beat 66 [+0.38s]  ding             CLASSIC · 1955
  379.63s  beat 66 [+0.38s]  card             Solomon AschLine tests, early 
  387.30s  beat 67 [+0.00s]  whoosh-whip      cine:whip
- 388.25s  beat 67 [+0.95s]  countdown-beep   3
- 388.85s  beat 67 [+1.55s]  countdown-beep   2
- 389.45s  beat 67 [+2.15s]  countdown-beep   1
- 390.05s  beat 67 [+2.75s]  ding             C
- 396.60s  beat 69 [+0.00s]  whoosh           cine:zoom
- 401.35s  beat 69 [+4.75s]  click-mech       answer A
- 401.63s  beat 69 [+5.03s]  click-mech       answer A
- 401.91s  beat 69 [+5.31s]  click-mech       answer A
- 402.19s  beat 69 [+5.59s]  click-mech       answer A
- 402.47s  beat 69 [+5.87s]  click-mech       answer A
- 402.75s  beat 69 [+6.15s]  click-mech       answer A
- 404.25s  beat 70 [+0.00s]  whoosh-silk      cine:leak
- 413.95s  beat 72 [+0.00s]  whoosh           cine:zoom
- 428.80s  beat 73 [+6.60s]  pop              bar 1 opponent
- 432.05s  beat 74 [+3.00s]  pop              bar 2 opponents
- 434.45s  beat 74 [+5.40s]  boom             bar 3 opponents
- 434.70s  beat 75 [+0.00s]  swish            cine:mask
- 438.35s  beat 76 [+0.00s]  whoosh           cine:zoom
- 445.75s  beat 77 [+0.15s]  shutter          
- 445.90s  beat 77 [+0.30s]  count-start      3
- 446.79s  beat 77 [+1.19s]  count-end        3
- 453.65s  beat 78 [+0.00s]  swish            cine:mask
- 455.47s  beat 78 [+1.82s]  boom             cine:impact on key word
- 461.30s  beat 79 [+0.00s]  swoosh-reverse   cine:carry
- 470.15s  beat 80 [+0.00s]  whoosh           cine:zoom
- 476.20s  beat 81 [+0.00s]  swish            cine:mask
- 476.52s  beat 81 [+0.32s]  card             01Silence from fearBending to 
- 476.62s  beat 81 [+0.42s]  card             02A sharp refusalTrying to mak
- 476.70s  beat 81 [+0.50s]  ding             VS
- 485.85s  beat 82 [+0.00s]  whoosh-whip      cine:whip
- 486.17s  beat 82 [+0.32s]  card             01FearHiding · going along
- 486.27s  beat 82 [+0.42s]  card             02A limitA clear personal boun
- 486.37s  beat 82 [+0.52s]  card             03A principleActing on values
- 490.10s  beat 83 [-1.40s]  riser-cinematic  cine:chapter riser (starts in previous beat)
- 492.02s  beat 83 [+0.52s]  boom             cine:chapter hit
- 493.82s  beat 83 [+2.32s]  boom             cine:impact on key word
- 496.75s  beat 84 [+0.00s]  swish            cine:mask
- 497.06s  beat 84 [+0.31s]  shutter          
- 497.07s  beat 84 [+0.32s]  card             01Pair a limit with a warm phr
- 497.17s  beat 84 [+0.42s]  card             02State your limit, not their 
- 497.27s  beat 84 [+0.52s]  card             03Let the pause settle calmly
- 505.60s  beat 85 [+0.00s]  whoosh-whip      cine:whip
- 514.45s  beat 86 [+0.00s]  typewriter-key   typing…
- 514.45s  beat 86 [+0.00s]  whoosh-silk      cine:leak
- 515.00s  beat 86 [+0.55s]  pop              message
- 515.30s  beat 86 [+0.85s]  typewriter-key   typing…
- 516.05s  beat 86 [+1.60s]  pop              message
- 518.00s  beat 86 [+3.55s]  bubble           message
- 520.05s  beat 86 [+5.60s]  typewriter-key   typing…
- 520.80s  beat 86 [+6.35s]  pop              message
- 523.70s  beat 87 [+0.00s]  typewriter-key   typing…
- 523.70s  beat 87 [+0.00s]  whoosh           cine:zoom
- 524.25s  beat 87 [+0.55s]  pop              message
- 527.65s  beat 87 [+3.95s]  bubble           message
- 530.85s  beat 87 [+7.15s]  bubble           message
- 532.15s  beat 88 [+0.00s]  whoosh-whip      cine:whip
- 537.00s  beat 89 [+0.00s]  swish            cine:mask
- 537.15s  beat 89 [+0.15s]  shutter          
- 544.65s  beat 90 [+0.00s]  whoosh           cine:zoom
- 549.50s  beat 91 [+0.00s]  whoosh-whip      cine:whip
- 558.75s  beat 92 [+0.00s]  swish            cine:mask
- 566.80s  beat 93 [+0.00s]  whoosh-silk      cine:leak
- 566.80s  beat 93 [+0.00s]  ambience-cafe    cine:the opening café bed returns (callback)
- 576.30s  beat 94 [+2.25s]  laugh-soft       cine:a soft laugh at the table
- 581.30s  beat 95 [+0.00s]  ambience-fade    cine:café bed fades with the light
- 587.75s  beat 96 [+0.00s]  swoosh-reverse   cine:carry
- 594.60s  beat 97 [+0.00s]  whoosh           cine:zoom
- 597.15s  beat 97 [+2.55s]  boom             cine:impact on key word
- 599.45s  beat 98 [+0.00s]  swish            cine:mask
- 599.45s  beat 98 [+0.00s]  ambience-cafe    cine:low café bed under the CTA
+ 390.05s  beat 67 [+2.75s]  countdown-beep   3
+ 391.05s  beat 67 [+3.75s]  countdown-beep   2
+ 392.05s  beat 67 [+4.75s]  countdown-beep   1
+ 393.05s  beat 67 [+5.75s]  ding             C
+ 399.95s  beat 69 [+0.00s]  whoosh           cine:zoom
+ 404.70s  beat 69 [+4.75s]  click-mech       answer A
+ 404.98s  beat 69 [+5.03s]  click-mech       answer A
+ 405.26s  beat 69 [+5.31s]  click-mech       answer A
+ 405.54s  beat 69 [+5.59s]  click-mech       answer A
+ 405.82s  beat 69 [+5.87s]  click-mech       answer A
+ 406.10s  beat 69 [+6.15s]  click-mech       answer A
+ 407.60s  beat 70 [+0.00s]  swish            cine:mask
+ 417.30s  beat 72 [+0.00s]  whoosh-whip      cine:whip
+ 432.15s  beat 73 [+6.60s]  pop              bar 1 opponent
+ 435.40s  beat 74 [+3.00s]  pop              bar 2 opponents
+ 437.80s  beat 74 [+5.40s]  boom             bar 3 opponents
+ 438.05s  beat 75 [+0.00s]  swish            cine:mask
+ 441.70s  beat 76 [+0.00s]  whoosh           cine:zoom
+ 449.10s  beat 77 [+0.15s]  shutter          
+ 449.25s  beat 77 [+0.30s]  count-start      3
+ 450.14s  beat 77 [+1.19s]  count-end        3
+ 456.55s  beat 78 [-0.45s]  riser-cinematic  cine:tease tag (short riser into the question)
+ 457.00s  beat 78 [+0.00s]  whoosh-whip      cine:whip
+ 458.67s  beat 78 [+1.67s]  boom             cine:impact on key word
+ 464.65s  beat 79 [+0.00s]  swoosh-reverse   cine:carry
+ 473.50s  beat 80 [+0.00s]  whoosh           cine:zoom
+ 479.13s  beat 80 [+5.63s]  boom             cine:word slam: strength
+ 479.55s  beat 81 [+0.00s]  whoosh-silk      cine:leak
+ 485.62s  beat 81 [+6.07s]  whoosh-whip      montage cut
+ 486.04s  beat 81 [+6.49s]  pop              panel lands
+ 489.20s  beat 82 [+0.00s]  whoosh-whip      cine:whip
+ 492.87s  beat 82 [+3.67s]  whoosh-whip      montage cut
+ 493.29s  beat 82 [+4.09s]  pop              panel lands
+ 493.45s  beat 83 [-1.40s]  riser-cinematic  cine:chapter riser (starts in previous beat)
+ 494.07s  beat 82 [+4.87s]  whoosh-whip      montage cut
+ 494.49s  beat 82 [+5.29s]  pop              panel lands
+ 495.37s  beat 83 [+0.52s]  boom             cine:chapter hit
+ 497.17s  beat 83 [+2.32s]  boom             cine:impact on key word
+ 500.10s  beat 84 [+0.00s]  swish            cine:mask
+ 502.17s  beat 84 [+2.07s]  whoosh-whip      montage cut
+ 502.59s  beat 84 [+2.49s]  pop              panel lands
+ 505.37s  beat 84 [+5.27s]  whoosh-whip      montage cut
+ 505.79s  beat 84 [+5.69s]  pop              panel lands
+ 508.95s  beat 85 [+0.00s]  whoosh-whip      cine:whip
+ 517.80s  beat 86 [+0.00s]  typewriter-key   typing…
+ 517.80s  beat 86 [+0.00s]  whoosh           cine:zoom
+ 518.35s  beat 86 [+0.55s]  pop              message
+ 518.65s  beat 86 [+0.85s]  typewriter-key   typing…
+ 519.40s  beat 86 [+1.60s]  pop              message
+ 521.35s  beat 86 [+3.55s]  bubble           message
+ 523.40s  beat 86 [+5.60s]  typewriter-key   typing…
+ 524.15s  beat 86 [+6.35s]  pop              message
+ 527.05s  beat 87 [+0.00s]  typewriter-key   typing…
+ 527.05s  beat 87 [+0.00s]  swish            cine:mask
+ 527.60s  beat 87 [+0.55s]  pop              message
+ 531.00s  beat 87 [+3.95s]  bubble           message
+ 534.20s  beat 87 [+7.15s]  bubble           message
+ 535.50s  beat 88 [+0.00s]  whoosh-whip      cine:whip
+ 536.25s  beat 88 [+0.75s]  boom             cine:word slam: vanilla
+ 540.35s  beat 89 [+0.00s]  whoosh           cine:zoom
+ 546.02s  beat 89 [+5.67s]  whoosh-whip      montage cut
+ 546.44s  beat 89 [+6.09s]  pop              panel lands
+ 548.00s  beat 90 [+0.00s]  swish            cine:mask
+ 552.85s  beat 91 [+0.00s]  whoosh-whip      cine:whip
+ 562.10s  beat 92 [+0.00s]  whoosh           cine:zoom
+ 570.15s  beat 93 [+0.00s]  whoosh-silk      cine:leak
+ 570.15s  beat 93 [+0.00s]  ambience-cafe    cine:the opening café bed returns (callback)
+ 579.65s  beat 94 [+2.25s]  laugh-soft       cine:a soft laugh at the table
+ 584.65s  beat 95 [+0.00s]  ambience-fade    cine:café bed fades with the light
+ 591.10s  beat 96 [+0.00s]  swoosh-reverse   cine:carry
+ 597.95s  beat 97 [+0.00s]  whoosh           cine:zoom
+ 600.50s  beat 97 [+2.55s]  boom             cine:impact on key word
+ 602.80s  beat 98 [+0.00s]  swish            cine:mask
+ 602.80s  beat 98 [+0.00s]  ambience-cafe    cine:low café bed under the CTA
