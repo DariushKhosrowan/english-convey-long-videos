@@ -1,4 +1,11 @@
-# Video #1 deck (v3) — 98 beats, presenter hidden, **cinematic edit**
+# Video #1 deck (v4) — 98 beats, presenter hidden, **cinematic retention edit**
+
+v4 (2026-12-08) adds the retention layer on top of v3: every card / split / bullet layout (beats 10, 19, 24, 28–30, 36,
+46, 53, 57, 61, 81, 82, 84) is now a full-bleed `montage` cut on the narration word; 28–30 are one continuous
+visual model (imagined reactions multiply, then collapse into the real reply); word slams (spoken words only) every
+~20–40 s; the narration's own questions as YouTube-style tease tags (16, 27, 58, 62, 78); chapter cards carry a
+chapter scrubber; Asch beat 67 is a live "pause & guess" (3-s countdown ring + comment prompt); takeaway lines are
+left-aligned over photos. v4 lives in the `V4` table of `make_yaml.py`.
 
 v3 (2026-12-07) plays the deck as one continuous animated edit (`edit_style: cinematic`): a camera on every beat,
 real cross-transitions through the outgoing frame, words landing on the narration, no slide chrome. The narration
